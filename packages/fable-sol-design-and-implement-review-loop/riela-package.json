@@ -1,0 +1,46 @@
+{
+  "name": "fable-sol-design-and-implement-review-loop",
+  "version": "0.1.0",
+  "title": "fable-sol-design-and-implement-review-loop",
+  "description": "Fable 5.2 design, implementation plans, design review, reviews and integration review; GPT-6.2 Sol (medium) implements every dependency-ready plan in unbounded shared-branch fanout; Fable reviews are read-only; detailed implementation revision briefs return immediately to the owning GPT-6.2 Sol implementer for correction and independent re-review.",
+  "tags": [
+    "workflow",
+    "claude-code",
+    "codex",
+    "fable",
+    "sol",
+    "review"
+  ],
+  "registry": "default",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/fable-sol-design-and-implement-review-loop",
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "fable-sol-design-and-implement-review-loop",
+    "description": "Fable 5.2 design, implementation plans, design review, reviews and integration review; GPT-6.2 Sol (medium) implements every dependency-ready plan in unbounded shared-branch fanout; Fable reviews are read-only; detailed implementation revision briefs return immediately to the owning GPT-6.2 Sol implementer for correction and independent re-review.",
+    "tags": [
+      "workflow",
+      "claude-code",
+      "codex",
+      "fable",
+      "sol",
+      "review"
+    ],
+    "backends": [
+      "claude-code-agent",
+      "codex-agent",
+      "command"
+    ]
+  },
+  "backends": [
+    "claude-code-agent",
+    "codex-agent",
+    "command"
+  ],
+  "skillDirectory": "skills",
+  "checksum": "6a0650a708103ae923f3443441d0d47c",
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "839fa1b4bbc7c34dc133fcc54593a8ec44a5d4b57c535195f51deaf8e2f4a54f"
+  }
+}
