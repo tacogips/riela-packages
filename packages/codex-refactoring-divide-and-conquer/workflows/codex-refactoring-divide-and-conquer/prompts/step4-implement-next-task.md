@@ -20,7 +20,7 @@ Rules:
   shared abstraction solely because two code blocks look similar.
 - Do not stage, commit, push, or revert unrelated dirty worktree changes.
 - Do not run a repository-wide formatter or modify shared lockfiles/build metadata unless the task explicitly owns them.
-- Use branch-isolated build/cache output paths when the toolchain supports them.
+- Do not redirect build or cache output to ad-hoc directories (for example `/tmp`, `CARGO_TARGET_DIR` or `--target-dir`); follow the build locations configured by the project and the user (such as `build.build-dir` in `~/.cargo/config.toml`).
 - Do not broaden the refactor beyond the task's owned paths unless a dependency is unavoidable and documented.
 - Update the plan progress log immediately after the task iteration.
 - Mark the task completed only when every completion criterion is met and verification evidence is recorded.

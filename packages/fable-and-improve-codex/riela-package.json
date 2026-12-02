@@ -11,7 +11,7 @@
     "review"
   ],
   "registry": "default",
-  "checksum": "e1e35b8300bb582e4c8c51d94cedaab8",
+  "checksum": "03b854250da04c74b0268366bb03189a",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/fable-and-improve-codex",
   "repository": "https://github.com/tacogips/riela-packages",
@@ -32,7 +32,7 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "eef8b8a0ef3068abfa0d43d2174495501c0bf0a7584c7f92b6ff165dbfb7c446"
+    "digest": "a40fedb17b2bb5f491eaf107a5e9b8eb1b17d9698794de24b410c5f84eb4979c"
   },
   "backends": [
     "claude-code-agent",

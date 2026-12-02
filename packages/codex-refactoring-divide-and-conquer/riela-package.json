@@ -7,7 +7,7 @@
     "workflow"
   ],
   "registry": "default",
-  "checksum": "65c8a73d6b38ecdb2651ce5dbb955570",
+  "checksum": "b89d56fb1cf9e316704f010dca288d50",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/codex-refactoring-divide-and-conquer",
   "dependencies": [
@@ -26,7 +26,7 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "c08a4c2c654219deeb4a95df270f9556e71f6dec5fc2aaa8538c104b4462c5e1"
+    "digest": "bca6f7471c53b66e7e7482519e7fcf8c4cbd69b3550e757db3f54684980c9e4b"
   },
   "backends": [
     "codex-agent"

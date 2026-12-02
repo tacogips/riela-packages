@@ -30,7 +30,7 @@ Shared-write protocol:
 - Prefer small contextual patches; if the file changed since your read, re-read and adapt before writing. Do not replace a whole file from stale content. After writing, read again and check both your intended behavior and already-present changes from other workers.
 - Compare fresh content with earlier snapshots and intended changes whenever unexpected test/diff changes occur. Fix detected lost behavior by combining current content and saved intent. If concurrent writers make repair unstable, record a concrete repair request for the serial join.
 - Never remove another worker's edits as unrelated scope; never git restore/reset/checkout/stash/add/commit/push/merge or create worktrees. Do not run broad formatters or shared generated-file rewrites concurrently.
-- Keep progress and evidence plan-local. Distinguish tests run on a moving shared tree from final stable verification. Use isolated build-output directories when supported; defer commands with shared output mutation to serial verification.
+- Keep progress and evidence plan-local. Distinguish tests run on a moving shared tree from final stable verification. Do not redirect build output to ad-hoc directories (for example `/tmp`, `CARGO_TARGET_DIR` or `--target-dir`); follow the build locations configured by the project and the user (such as `build.build-dir` in `~/.cargo/config.toml`). Defer commands with shared output mutation to serial verification.
 - Preserve intended hunks and behavior before they can be overwritten; end-of-branch snapshots alone are insufficient. Do not overwrite old evidence when retrying.
 
 
