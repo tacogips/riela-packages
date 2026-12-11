@@ -1,0 +1,52 @@
+{
+  "executionBackend": "codex-agent",
+  "model": "gpt-6.1-terra",
+  "agentSandbox": "danger-full-access",
+  "modelFreeze": false,
+  "effort": "medium",
+  "id": "terra-implement",
+  "description": "Implement the Opus design plan cleanly, run scoped verification with sccache, write hash-bound logs, and update target/opt-loop/history.md.",
+  "promptTemplateFile": "prompts/terra-implement.md",
+  "variables": {},
+  "output": {
+    "description": "Summary of implementation and verification results.",
+    "jsonSchema": {
+      "type": "object",
+      "properties": {
+        "slice_id": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "changed_files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "slice_id",
+        "status",
+        "changed_files",
+        "verified",
+        "unresolved"
+      ],
+      "additionalProperties": false
+    },
+    "maxValidationAttempts": 1
+  }
+}

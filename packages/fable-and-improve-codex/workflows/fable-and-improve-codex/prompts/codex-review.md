@@ -46,3 +46,6 @@ Return one JSON object only:
 Always return `reviewBasis`, including on acceptance. Findings must include severity, file, message, intentReference, materialImpact, and fixCostBenefit.
 
 During native fanout review only runtimeVariables.implementation's assigned plan and its interaction with the shared tree. Inspect fresh files against saved intent and snapshots. Preserve overwrite evidence and repair requests in output. Do not mutate source or Git. Final combined-tree acceptance belongs to integration-review after all workers stop.
+## Fast Hash-Bound Verification Review Policy
+- **Do NOT blindly re-run the full compile/clippy/test suite** when the implementer has produced a fresh verification log under `target/` whose recorded `git diff | shasum -a 256` matches the current working tree diff and shows passing `fmt`, `clippy`, and targeted tests.
+- Inspect the diff, file sizes, architecture boundaries, and the hash-bound verification log first. Run a targeted verification command ONLY if the log is missing, stale (diff hash mismatch), incomplete, or if you suspect an uncovered edge case or regression.

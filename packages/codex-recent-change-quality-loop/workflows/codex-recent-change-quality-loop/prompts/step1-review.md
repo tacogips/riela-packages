@@ -32,3 +32,6 @@ Return JSON with:
 - `verificationSuggestions`
 
 If there are no changed files, still emit one explicit empty-scope review slice so the reducer receives evidence rather than treating an empty fanout as success.
+## Fast Hash-Bound Verification Review Policy
+- **Do NOT blindly re-run the full compile/clippy/test suite** when the implementer has produced a fresh verification log under `target/` whose recorded `git diff | shasum -a 256` matches the current working tree diff and shows passing `fmt`, `clippy`, and targeted tests.
+- Inspect the diff, file sizes, architecture boundaries, and the hash-bound verification log first. Run a targeted verification command ONLY if the log is missing, stale (diff hash mismatch), incomplete, or if you suspect an uncovered edge case or regression.

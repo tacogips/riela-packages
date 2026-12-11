@@ -1,0 +1,53 @@
+{
+  "executionBackend": "antigravity-agent",
+  "model": "gemini-4-neon",
+  "agentSandbox": "read-only",
+  "modelFreeze": false,
+  "effort": "high",
+  "id": "neon-review",
+  "description": "Adversarially review terra's diff and hash-bound verification log; decide whether to revise, loop to next slice, or finish.",
+  "promptTemplateFile": "prompts/neon-review.md",
+  "variables": {},
+  "output": {
+    "description": "Adversarial review verdict and loop decision.",
+    "jsonSchema": {
+      "type": "object",
+      "properties": {
+        "slice_id": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "needs_revision": {
+          "type": "boolean"
+        },
+        "continue_loop": {
+          "type": "boolean"
+        },
+        "verified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "slice_id",
+        "status",
+        "needs_revision",
+        "continue_loop",
+        "verified",
+        "findings"
+      ],
+      "additionalProperties": false
+    },
+    "maxValidationAttempts": 1
+  }
+}

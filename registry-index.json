@@ -1191,11 +1191,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "c792e98e0e00460c433646a2b19c453b"
+        "value": "0d700c6a504b72e5eb400441d7af3bae"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "06df15a063b636d1d9c59bd6952aa1fa104553487999935550e9b799b0ecb9ed"
+        "digest": "cfe279c38e7f885d001cf2d32566c87a6b17284b0ecf8514a6b00303d073c934"
       }
     },
     {
@@ -1331,11 +1331,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "97b72a8845c4346d650b76679991baf0"
+        "value": "5140c7b5264ea9ac25053812480cb001"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "4e2feb60cde44fba01986b17a86b989ae582864bfed52a030e2333319b450bbe"
+        "digest": "96ac4a088ac7a3e9919ea454e28b0536ce1e9e0ca4aa13a8027a3eea1953701d"
       }
     },
     {
@@ -1512,11 +1512,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "be2e610919d69251862b958cbd517d7d"
+        "value": "a657b262576fb58b9795ff3b7be5d156"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "2f815201fd5e3516d37b31269273db6e8e9e94d81e639d6bad98589ed6aeb08b"
+        "digest": "1a8363079e6435d747c45a98889680aa177340bb91226943e000e226600051d9"
       }
     },
     {
@@ -2699,11 +2699,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "03b854250da04c74b0268366bb03189a"
+        "value": "53cbe4e86d24bc7c2c2aebd68cd6782d"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "a40fedb17b2bb5f491eaf107a5e9b8eb1b17d9698794de24b410c5f84eb4979c"
+        "digest": "44f80f8b09d04f4800604328518636180905cfcced31743b001ca69b8e879c2b"
       }
     },
     {
@@ -2747,11 +2747,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "6aad4a88ad3578e847f401a8c2779418"
+        "value": "b21d4cba261aef31660ef40167fcb09a"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "48ff4958172209c92a4c211fb40bc2cf86f39d0c48533682554c3e31363162a8"
+        "digest": "3a60e02b701bb91e97a80cd86466f9495e570e5293f1e98351550e2e48a22bb9"
       }
     },
     {
@@ -2853,11 +2853,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "2a6a088b8af4e35db83f5de0a63c67c5"
+        "value": "c2578ce002d83f5a163eaa4591bb318f"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "974ad02d79a46c5b6e2d2a9b303ae5d3807dec829dcf43e1c86d912026fbba59"
+        "digest": "bd204cc35e3be981a5288bab03175e5333ed809df8fef1f4e45b1f4e9241c45a"
       }
     },
     {
@@ -3002,6 +3002,35 @@
       }
     },
     {
+      "name": "neon-opus-terra-optimization-loop",
+      "directory": "packages/neon-opus-terra-optimization-loop",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "description": "Riela workflow package for neon-opus-terra-optimization-loop",
+      "tags": [
+        "workflow"
+      ],
+      "registry": "local",
+      "workflow": {
+        "directory": "workflows/neon-opus-terra-optimization-loop",
+        "tags": [],
+        "backends": []
+      },
+      "backends": [],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "b226b27e58b98eba113a9c18a2fd2e45"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "477532b2ccd67eca939cc37b6c7510cf617271de0865f573bb4639339f3b6cf5"
+      }
+    },
+    {
       "name": "opus-terra-design-and-implement-review-loop",
       "directory": "packages/opus-terra-design-and-implement-review-loop",
       "version": "0.1.28",
@@ -3048,11 +3077,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "d28d4747f59bd389fc381e7dd1cc9f56"
+        "value": "c7ee156b338d15b9653803e3e810eb99"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "424ceb3e4e509ff4f75853dd55b8e7f68cc6bf69aad0a3c7a84cc8537f6b3f42"
+        "digest": "b9c2da35f6a476b89739e6b7ff5fe91fce6136d5d9cba48086d77402a228d6d8"
       }
     },
     {

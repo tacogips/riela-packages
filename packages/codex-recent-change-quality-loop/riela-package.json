@@ -7,7 +7,7 @@
     "workflow"
   ],
   "registry": "default",
-  "checksum": "be2e610919d69251862b958cbd517d7d",
+  "checksum": "a657b262576fb58b9795ff3b7be5d156",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/codex-recent-change-quality-loop",
   "dependencies": [
@@ -26,7 +26,7 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "2f815201fd5e3516d37b31269273db6e8e9e94d81e639d6bad98589ed6aeb08b"
+    "digest": "1a8363079e6435d747c45a98889680aa177340bb91226943e000e226600051d9"
   },
   "backends": [
     "codex-agent"

@@ -1,0 +1,64 @@
+{
+  "executionBackend": "antigravity-agent",
+  "model": "gemini-4-neon",
+  "agentSandbox": "read-only",
+  "modelFreeze": false,
+  "effort": "high",
+  "id": "neon-audit",
+  "description": "Audit repository for quality improvements, performance bottlenecks, and crate/package restructuring; select next highest-impact slice.",
+  "promptTemplateFile": "prompts/neon-audit.md",
+  "variables": {},
+  "output": {
+    "description": "Structured audit selection for this loop iteration.",
+    "jsonSchema": {
+      "type": "object",
+      "properties": {
+        "all_done": {
+          "type": "boolean"
+        },
+        "iteration": {
+          "type": "integer"
+        },
+        "slice_id": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "target_crates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "remaining_backlog": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "all_done",
+        "iteration",
+        "slice_id",
+        "category",
+        "summary",
+        "target_crates",
+        "findings",
+        "remaining_backlog"
+      ],
+      "additionalProperties": false
+    },
+    "maxValidationAttempts": 1
+  }
+}

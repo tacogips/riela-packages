@@ -80,3 +80,6 @@ Return adapter JSON with this shape:
 Always return `reviewBasis`, including on acceptance. A high or mid finding is valid only when it includes a credible attackOrFailurePath, intentReference, materialImpact, and fixCostBenefit.
 
 In native fanout, review only runtimeVariables.implementation's assigned plan and its interaction with the shared tree. Read per-edit intent and snapshots, detect changes lost since implementation, and record evidence for the serial integration reviewer. Do not modify files or run git mutations. A moving tree invalidates stale review evidence: re-read affected files and report drift. Preserve planId and repair requests in your payload; branch acceptance does not replace final combined-tree review.
+## Fast Hash-Bound Verification Review Policy
+- **Do NOT blindly re-run the full compile/clippy/test suite** when the implementer has produced a fresh verification log under `target/` whose recorded `git diff | shasum -a 256` matches the current working tree diff and shows passing `fmt`, `clippy`, and targeted tests.
+- Inspect the diff, file sizes, architecture boundaries, and the hash-bound verification log first. Run a targeted verification command ONLY if the log is missing, stale (diff hash mismatch), incomplete, or if you suspect an uncovered edge case or regression.

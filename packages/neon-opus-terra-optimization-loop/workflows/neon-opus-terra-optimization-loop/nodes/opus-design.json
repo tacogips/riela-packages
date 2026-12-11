@@ -1,0 +1,59 @@
+{
+  "executionBackend": "claude-code-agent",
+  "model": "claude-opus-5-5",
+  "agentSandbox": "workspace-write",
+  "modelFreeze": false,
+  "effort": "high",
+  "id": "opus-design",
+  "description": "Design concrete, safe refactoring/performance/restructuring plan and write target/opt-loop/current-slice-plan.md.",
+  "promptTemplateFile": "prompts/opus-design.md",
+  "variables": {},
+  "output": {
+    "description": "Summary of the concrete design plan written to target/opt-loop/current-slice-plan.md.",
+    "jsonSchema": {
+      "type": "object",
+      "properties": {
+        "slice_id": {
+          "type": "string"
+        },
+        "plan_path": {
+          "type": "string"
+        },
+        "target_crates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "files_to_touch": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verify_commands": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "risks_and_invariants": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "slice_id",
+        "plan_path",
+        "target_crates",
+        "files_to_touch",
+        "verify_commands",
+        "risks_and_invariants"
+      ],
+      "additionalProperties": false
+    },
+    "maxValidationAttempts": 1
+  }
+}

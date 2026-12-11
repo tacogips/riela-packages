@@ -1,0 +1,76 @@
+{
+  "workflowId": "neon-opus-terra-optimization-loop",
+  "description": "Self-looping improvement, performance optimization, and crate/package restructuring loop (neon-audit -> opus-design -> terra-implement -> neon-review -> loop).",
+  "entryStepId": "neon-audit",
+  "nodes": [
+    {
+      "id": "neon-audit",
+      "nodeFile": "nodes/neon-audit.json"
+    },
+    {
+      "id": "opus-design",
+      "nodeFile": "nodes/opus-design.json"
+    },
+    {
+      "id": "terra-implement",
+      "nodeFile": "nodes/terra-implement.json"
+    },
+    {
+      "id": "neon-review",
+      "nodeFile": "nodes/neon-review.json"
+    }
+  ],
+  "steps": [
+    {
+      "id": "neon-audit",
+      "nodeId": "neon-audit",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "opus-design",
+          "label": "!(all_done)"
+        }
+      ]
+    },
+    {
+      "id": "opus-design",
+      "nodeId": "opus-design",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "terra-implement"
+        }
+      ]
+    },
+    {
+      "id": "terra-implement",
+      "nodeId": "terra-implement",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "neon-review"
+        }
+      ]
+    },
+    {
+      "id": "neon-review",
+      "nodeId": "neon-review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "terra-implement",
+          "label": "needs_revision"
+        },
+        {
+          "toStepId": "neon-audit",
+          "label": "!(needs_revision) && continue_loop"
+        }
+      ]
+    }
+  ],
+  "defaults": {
+    "nodeTimeoutMs": 7200000,
+    "maxLoopIterations": 6,
+    "maxSteps": 30
+  }
+}

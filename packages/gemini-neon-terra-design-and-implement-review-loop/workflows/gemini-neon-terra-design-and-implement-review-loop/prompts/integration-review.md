@@ -80,3 +80,6 @@ For each high/mid finding, return a self-contained repair brief in payload.repai
 - completionCriteria: observable checks that prove this specific finding resolved, including current-source evidence and preserved adjacent behavior.
 
 If the fix exceeds authorized paths or changes accepted design/plan ownership, state the blocker and required scope amendment explicitly; do not authorize an out-of-scope edit. Preserve all independent review dispositions and nonzero baseline results. Keep findings and feedback complete until the next independent review verifies Terra's correction. Set when.needs_revision and payload.needs_revision true, and payload.accepted false, whenever a material finding remains. On acceptance use empty repairRequests. Never report reviewer self-repairs.
+## Fast Hash-Bound Verification Review Policy
+- **Do NOT blindly re-run the full compile/clippy/test suite** when the implementer has produced a fresh verification log under `target/` whose recorded `git diff | shasum -a 256` matches the current working tree diff and shows passing `fmt`, `clippy`, and targeted tests.
+- Inspect the diff, file sizes, architecture boundaries, and the hash-bound verification log first. Run a targeted verification command ONLY if the log is missing, stale (diff hash mismatch), incomplete, or if you suspect an uncovered edge case or regression.

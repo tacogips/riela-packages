@@ -9,7 +9,7 @@
     "review"
   ],
   "registry": "default",
-  "checksum": "c792e98e0e00460c433646a2b19c453b",
+  "checksum": "0d700c6a504b72e5eb400441d7af3bae",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/codex-adversarial-implementation-review-loop",
   "dependencies": [
@@ -30,7 +30,7 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "06df15a063b636d1d9c59bd6952aa1fa104553487999935550e9b799b0ecb9ed"
+    "digest": "cfe279c38e7f885d001cf2d32566c87a6b17284b0ecf8514a6b00303d073c934"
   },
   "backends": [
     "codex-agent"

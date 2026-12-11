@@ -59,3 +59,8 @@ Return adapter JSON with:
 - `payload.reviewSubject`
 - `payload.blockingFindings`
 - `payload.handoffSummary`
+## Fast Verification & Hash-Bound Evidence Policy
+- **Reuse build cache (`sccache`)**: Keep `sccache` enabled during implementation builds/tests for cross-worktree cache hits; fall back to `RUSTC_WRAPPER=""` only if `sccache` returns an error.
+- **Scoped workspace verification**: Run `fmt`, `clippy`, and `nextest`/`test` ONLY on the packages touched by this slice (plus direct dependents when a public API changed, and architecture-boundary tests if present). Never run `--release` unless cutting a release. When a large root binary crate is touched, target `--lib --bins` plus only the specific affected `--test <name>` binaries during intermediate loop iterations.
+- **Hash-bound verification log**: Write the exact verification commands, exit codes, summary lines, and the current `git diff | shasum -a 256` digest into a verification log file under `target/` (and cite its path and sha256 in your output) so read-only reviewers can verify freshness without redundantly recompiling the same diff.
+- **Failed-test-only fix rounds**: When fixing test failures or revision findings, re-run ONLY the specific failed test(s) / test binary on each fix round; run the full touched-package test suite ONCE at the very end after all targeted failures pass.
