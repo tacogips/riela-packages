@@ -42,3 +42,11 @@ Return JSON with:
 - `authorSelfCheck`
 
 Report authorSelfCheck as {checks: [{criterion, evidence}], findings: [], verificationGaps: [], residualRisks: []}. Cite actual paths and command outcomes. Explicitly report unresolved high/mid findings and blocked checks; never claim completion when they remain.
+
+### Quint and Lean 4 verification
+
+Before handing off even an unchanged design, select a concrete acceptance invariant and model its initial state, allowed transitions and failure cases. Include the invariant and replay instructions in the design handoff. Revise and recheck on failure.
+
+Probe Quint and Lean 4 independently in this workspace with `quint --version` and `lean --version`. Respect project pins. If a shim has no selected version, try an already installed compatible toolchain via mise or elan. Only an unavailable tool or missing toolchain permits a skip. Record its reason and still run the other check. Never install tools or change defaults.
+
+For each available tool, reuse relevant specifications or create a minimal scoped check in permitted scratch space. Run `quint typecheck` then `quint run --invariant=<name>` on a model with reachable transitions. Report bounds and seed as simulation evidence. Run `lean` on a Lean 4 proof of the corresponding property without sorry, admit or assumed conclusions. Record the property, assumptions, reproducible inputs, commands, exit codes and results or skips in existing evidence fields or referenced artifacts. Errors, timeouts, counterexamples and incomplete proofs block acceptance until resolved. Preserve normal tests and the output schema.

@@ -35,10 +35,10 @@
       "codex-agent"
     ]
   },
-  "checksum": "b4ae70db3cc7b242418d08cb74f2e479",
+  "checksum": "0a901d1c63ad06cfe4e222b4e3cb0cce",
   "checksumAlgorithm": "md5",
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "dbc7a7e083a500842dffeb0d34d2254ab429e49771a1b4040dee2e86c308d140"
+    "digest": "31ab2284150918cb1201254f1b8447c13b714569d7309cddee78f8d18f6985e0"
   }
 }

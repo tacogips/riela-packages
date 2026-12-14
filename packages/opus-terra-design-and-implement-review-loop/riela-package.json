@@ -38,9 +38,9 @@
     "command"
   ],
   "skillDirectory": "skills",
-  "checksum": "c7ee156b338d15b9653803e3e810eb99",
+  "checksum": "2a2aa5edbb4b2eccc7b5eb4b52ea1427",
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "b9c2da35f6a476b89739e6b7ff5fe91fce6136d5d9cba48086d77402a228d6d8"
+    "digest": "0c4449c5b7b0b34894f3eb008d1ffff33981ec52842c3d41218b9942ae621b73"
   }
 }

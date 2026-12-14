@@ -65,3 +65,7 @@ For each high/mid finding, return a self-contained repair brief in payload.repai
 - completionCriteria: observable checks that prove this specific finding resolved, including current-source evidence and preserved adjacent behavior.
 
 If the fix exceeds authorized paths or changes accepted design/plan ownership, state the blocker and required scope amendment explicitly; do not authorize an out-of-scope edit. Preserve all independent review dispositions and nonzero baseline results. Keep findings and feedback complete until the next independent review verifies Terra's correction. Set when.needs_revision and payload.needs_revision true, and payload.accepted false, whenever a material finding remains. On acceptance use empty repairRequests. Never report reviewer self-repairs.
+
+### Quint and Lean 4 verification
+
+Before approval, inspect design evidence for both Quint and Lean 4. Require a concrete invariant, reproducible successful checks or an explicit per-tool unavailability reason. Route missing, stale, failed or inconclusive evidence through the existing revision path.

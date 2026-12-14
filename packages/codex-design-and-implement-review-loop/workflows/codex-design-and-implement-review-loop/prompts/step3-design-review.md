@@ -47,3 +47,7 @@ Return adapter JSON with this shape:
 Use `when.needs_revision: false`, `payload.needs_revision: false`, and `payload.accepted: true` only when there are no high or mid findings.
 
 Independently check authorSelfCheck against the artifacts. Missing evidence or a verification gap is blocking only when it prevents assessment of an accepted requirement or one of the material risks above. Do not accept an unsupported author assertion about such a requirement or risk.
+
+### Quint and Lean 4 verification
+
+Before approval, inspect design evidence for both Quint and Lean 4. Require a concrete invariant, reproducible successful checks or an explicit per-tool unavailability reason. Route missing, stale, failed or inconclusive evidence through the existing revision path.

@@ -1,5 +1,5 @@
 {
-  "checksum": "b226b27e58b98eba113a9c18a2fd2e45",
+  "checksum": "5a16ee05410c3e2084bb8e93d7cd5e4a",
   "checksumAlgorithm": "md5",
   "description": "Riela workflow package for neon-opus-terra-optimization-loop",
   "name": "neon-opus-terra-optimization-loop",
@@ -11,6 +11,6 @@
   "workflowDirectory": "workflows/neon-opus-terra-optimization-loop",
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "477532b2ccd67eca939cc37b6c7510cf617271de0865f573bb4639339f3b6cf5"
+    "digest": "fefaf006ecbe3d0b16597108ee0c0fcb4581f7b5eda0214d06bd0486e45e4691"
   }
 }

@@ -1331,11 +1331,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "5140c7b5264ea9ac25053812480cb001"
+        "value": "2121e487d38dc3b4c1c9165d5107805d"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "96ac4a088ac7a3e9919ea454e28b0536ce1e9e0ca4aa13a8027a3eea1953701d"
+        "digest": "c6a779b40e3f46612730a171440ec94969efb453da0bfe156f2eccad176e3fff"
       }
     },
     {
@@ -2799,11 +2799,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "b4ae70db3cc7b242418d08cb74f2e479"
+        "value": "0a901d1c63ad06cfe4e222b4e3cb0cce"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "dbc7a7e083a500842dffeb0d34d2254ab429e49771a1b4040dee2e86c308d140"
+        "digest": "31ab2284150918cb1201254f1b8447c13b714569d7309cddee78f8d18f6985e0"
       }
     },
     {
@@ -2853,11 +2853,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "c2578ce002d83f5a163eaa4591bb318f"
+        "value": "6ae2eb22a7773a4605ae8ecfd0f5aa75"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "bd204cc35e3be981a5288bab03175e5333ed809df8fef1f4e45b1f4e9241c45a"
+        "digest": "4df006dd3b6ae4ac2524d07b93565cf9119b677313b37a7b271a60f2835b0bc9"
       }
     },
     {
@@ -3023,11 +3023,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "b226b27e58b98eba113a9c18a2fd2e45"
+        "value": "5a16ee05410c3e2084bb8e93d7cd5e4a"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "477532b2ccd67eca939cc37b6c7510cf617271de0865f573bb4639339f3b6cf5"
+        "digest": "fefaf006ecbe3d0b16597108ee0c0fcb4581f7b5eda0214d06bd0486e45e4691"
       }
     },
     {
@@ -3077,11 +3077,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "c7ee156b338d15b9653803e3e810eb99"
+        "value": "2a2aa5edbb4b2eccc7b5eb4b52ea1427"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "b9c2da35f6a476b89739e6b7ff5fe91fce6136d5d9cba48086d77402a228d6d8"
+        "digest": "0c4449c5b7b0b34894f3eb008d1ffff33981ec52842c3d41218b9942ae621b73"
       }
     },
     {

@@ -10,3 +10,7 @@ Review `terra-implement`'s changes against `target/opt-loop/current-slice-plan.m
    - If any defect, missed caller, verification failure, or >= 1,000-line file exists: return `needs_revision: true, continue_loop: true`.
    - If clean AND high-impact backlog items remain (and fewer than 5 slices completed): return `needs_revision: false, continue_loop: true`.
    - If clean AND all high-impact slices are complete (or 5 slices completed): return `needs_revision: false, continue_loop: false`.
+
+### Quint and Lean 4 verification
+
+Before approval, inspect design and post-implementation evidence for both Quint and Lean 4. Require a concrete invariant, reproducible successful checks or an explicit per-tool unavailability reason. Route missing, stale, failed or inconclusive evidence through the existing revision path. Verify that tests connect the checked property to the current diff.

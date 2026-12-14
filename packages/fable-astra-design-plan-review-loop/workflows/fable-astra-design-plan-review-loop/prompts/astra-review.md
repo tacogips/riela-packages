@@ -34,3 +34,7 @@ reviewEvidence, acceptanceCoverage, residualLowRisks and unresolvedQuestions in
 payload. A rejection goes back to Fable with actionable feedback. Preserve the
 request and artifact paths across every round. Runtime loop exhaustion or stalls
 are unresolved outcomes, never implicit approval.
+
+### Quint and Lean 4 verification
+
+Before approval, inspect design evidence for both Quint and Lean 4. Require a concrete invariant, reproducible successful checks or an explicit per-tool unavailability reason. Route missing, stale, failed or inconclusive evidence through the existing revision path.

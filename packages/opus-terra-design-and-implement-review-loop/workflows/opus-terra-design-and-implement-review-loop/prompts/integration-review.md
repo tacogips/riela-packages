@@ -83,3 +83,7 @@ If the fix exceeds authorized paths or changes accepted design/plan ownership, s
 ## Fast Hash-Bound Verification Review Policy
 - **Do NOT blindly re-run the full compile/clippy/test suite** when the implementer has produced a fresh verification log under `target/` whose recorded `git diff | shasum -a 256` matches the current working tree diff and shows passing `fmt`, `clippy`, and targeted tests.
 - Inspect the diff, file sizes, architecture boundaries, and the hash-bound verification log first. Run a targeted verification command ONLY if the log is missing, stale (diff hash mismatch), incomplete, or if you suspect an uncovered edge case or regression.
+
+### Quint and Lean 4 verification
+
+Before approval, inspect combined implementation evidence for both Quint and Lean 4. Require a concrete invariant, reproducible successful checks or an explicit per-tool unavailability reason. Route missing, stale, failed or inconclusive evidence through the existing revision path. If reconciliation changed verified behavior, require fresh checks for the affected invariants on the merged diff.

@@ -7,7 +7,7 @@
     "workflow"
   ],
   "registry": "default",
-  "checksum": "5140c7b5264ea9ac25053812480cb001",
+  "checksum": "2121e487d38dc3b4c1c9165d5107805d",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/codex-design-and-implement-review-loop",
   "repository": "https://github.com/tacogips/riela-packages",
@@ -24,7 +24,7 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "96ac4a088ac7a3e9919ea454e28b0536ce1e9e0ca4aa13a8027a3eea1953701d"
+    "digest": "c6a779b40e3f46612730a171440ec94969efb453da0bfe156f2eccad176e3fff"
   },
   "backends": [
     "codex-agent",
