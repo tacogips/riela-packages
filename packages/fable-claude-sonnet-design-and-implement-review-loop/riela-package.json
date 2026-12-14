@@ -1,0 +1,35 @@
+{
+  "name": "fable-claude-sonnet-design-and-implement-review-loop",
+  "version": "0.1.0",
+  "title": "fable-claude-sonnet-design-and-implement-review-loop",
+  "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+  "tags": [
+    "workflow"
+  ],
+  "registry": "default",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/fable-claude-sonnet-design-and-implement-review-loop",
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "fable-claude-sonnet-design-and-implement-review-loop",
+    "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+    "tags": [
+      "workflow"
+    ],
+    "backends": [
+      "claude-code-agent",
+      "codex-agent",
+      "command"
+    ]
+  },
+  "backends": [
+    "claude-code-agent",
+    "codex-agent",
+    "command"
+  ],
+  "checksum": "4e107efb428dcd273ccda4715279182f",
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "dbfe58af4e99a08c990b66a68a231842e28d6ec41cb9e61a08615399b8d8a8a2"
+  }
+}
