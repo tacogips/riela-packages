@@ -1,14 +1,15 @@
 import { strict as assert } from 'node:assert';
-import { existsSync, readFileSync, readdirSync, mkdtempSync, cpSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, cpSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { resolveCommand, withAttempt } from './check-scratch';
 
 // Deterministic graph regression checks. Never invoke live model or git backends.
 const root = resolve('.');
+const rielaBin = resolveCommand(process.env.RIELA_BIN ?? 'riela', root);
 const read = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
 const bundle = (id: string) => join(root, 'packages', id, 'workflows', id);
-mkdirSync(join(root, 'tmp'), { recursive: true });
-const scratch = mkdtempSync(join(root, 'tmp', 'compact-regression.'));
+withAttempt('compact-regression', (scratch) => {
 const catalog = join(scratch, 'workflows');
 mkdirSync(catalog);
 for (const id of readdirSync(join(root, 'packages'))) {
@@ -560,7 +561,7 @@ function run(id: string, name: string, mutate: (m: any) => void, verify: (steps:
     writeFileSync(path, JSON.stringify(w));
     args[args.indexOf('--workflow-definition-dir') + 1] = local;
   }
-  const r = spawnSync(process.env.RIELA_BIN ?? 'riela', args, { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+  const r = spawnSync(rielaBin, args, { cwd: dir, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
   assert.equal(r.status, 0, `${name}: ${r.stdout}\n${r.stderr}`);
   const result = JSON.parse(r.stdout); assert.equal(result.status, 'completed');
   const steps = result.session.executions.map((e: any) => e.stepId);
@@ -572,7 +573,7 @@ function runExpectFailure(id: string, name: string, mutate: (m: any) => void, ex
   const dir = join(scratch, name); mkdirSync(dir);
   const mock = join(dir, 'mock.json'); writeFileSync(mock, JSON.stringify(m));
   const args = ['workflow', 'run', id, '--workflow-definition-dir', catalog, '--mock-scenario', mock, '--session-store', join(dir, 'sessions'), '--artifact-root', join(dir, 'artifacts'), '--variables', JSON.stringify({ memoryRoot: join(dir, 'memory'), noteRoot: join(dir, 'notes') }), '--output', 'json'];
-  const r = spawnSync(process.env.RIELA_BIN ?? 'riela', args, { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+  const r = spawnSync(rielaBin, args, { cwd: dir, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
   assert.notEqual(r.status, 0, `${name}: expected convergence failure`);
   assert.match(`${r.stdout}\n${r.stderr}`, expectedError, `${name}: expected convergence diagnostic`);
   total++; console.log(`${name}: passed (terminated with convergence diagnostic)`);
@@ -1264,4 +1265,5 @@ run(refactor, 'refactoring-revision', m => {
   assert.equal(steps.filter(s => s === 'step6-post-refactor-review').length, 2);
   assert(!steps.includes('step5-self-review'));
 });
-console.log(`${total} regressions passed; isolated evidence: ${scratch}`);
+console.log(`${total} regressions passed`);
+});

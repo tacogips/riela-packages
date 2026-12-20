@@ -139,7 +139,7 @@
           "label": "passed"
         },
         {
-          "toStepId": "design-review",
+          "toStepId": "design-revision",
           "label": "!(passed)"
         }
       ]
@@ -154,7 +154,7 @@
           "label": "passed"
         },
         {
-          "toStepId": "design-review",
+          "toStepId": "design-revision",
           "label": "!(passed)"
         }
       ]

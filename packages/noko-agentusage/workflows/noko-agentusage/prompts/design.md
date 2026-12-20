@@ -34,4 +34,4 @@ Unify per-turn usage and cost reporting with a typed provider
         price and duplicate terminal events without double charging. Integrate through
         adapter, aicli and flowrun. Test real CLI paths against independent fixtures.
 Astra: write design.md with concrete interfaces, invariants, failure order,
-    resource bounds, ownership and integration tests. Resolve review findings. No code.
+    resource bounds, ownership and integration tests. Author proofs/Agentusage.lean before review with meaningful general theorems and no postulates or sorry. Resolve review findings. No production code.

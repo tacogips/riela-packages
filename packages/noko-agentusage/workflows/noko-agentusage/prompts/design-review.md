@@ -38,7 +38,6 @@ Unify per-turn usage and cost reporting with a typed provider
         price and duplicate terminal events without double charging. Integrate through
         adapter, aicli and flowrun. Test real CLI paths against independent fixtures.
 Sol 6.2: independently review design, write design-review.md starting
-    APPROVED only on acceptance. On approval author proofs/Agentusage.lean with meaningful
-    general theorems and no postulates or sorry. Check .raven/noko-agentusage-record.log
-    for compilation failures. Return when.approved and payload.findings. Never edit
+    APPROVED only on acceptance. Review proofs/Agentusage.lean independently along with the design. Check
+    .raven/noko-agentusage-record.log for compilation failures; route corrections to the design worker. Return when.approved and payload.findings. Never edit
     correct previously accepted files on a retry.

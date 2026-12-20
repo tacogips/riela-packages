@@ -1,16 +1,31 @@
-import { describe, expect, test } from 'bun:test';
+import { describe, expect, test as bunTest } from 'bun:test';
+import { withAttempt } from './check-scratch';
 import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { rmSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
 const repo = resolve(import.meta.dir, '../../../..');
 const script = join(import.meta.dir, 'check-package-compat.ts');
-const scratch = join(repo, 'tmp/registry-contract-migration/verification/compat-verification/tests');
-mkdirSync(scratch, { recursive: true });
+let scratch: string;
+const test = (name: string, fn: () => void) => bunTest(name, () => {
+  const base = mkdtempSync(join(tmpdir(), 'compat-build-'));
+  const previous = process.env.RIELA_BUILD_ROOT;
+  process.env.RIELA_BUILD_ROOT = base;
+  let succeeded = false;
+  try { withAttempt('compat-fixture', directory => { scratch = directory; fn(); }); succeeded = true; }
+  finally {
+    if (previous === undefined) delete process.env.RIELA_BUILD_ROOT; else process.env.RIELA_BUILD_ROOT = previous;
+    if (succeeded) rmSync(base, { recursive: true, force: true });
+    else console.error(`Retained compatibility test build root: ${base}`);
+  }
+});
 function fixture() {
   const root = mkdtempSync(join(scratch, 'case-'));
   const source = join(root, 'source');
-  const evidence = join(root, 'evidence');
+  let evidence = '';
+  let invocation = 0;
   const cli = join(root, 'riela-stub');
   writeFileSync(cli, '#!/bin/sh\ncase "$*" in\n  "--version") echo 0.2.1;;\n  *"workflow run"*) echo \'{"status":"failed"}\';;\n  *) echo \'{"valid":true,"status":"completed"}\';;\nesac\n');
   chmodSync(cli, 0o755);
@@ -32,8 +47,8 @@ function fixture() {
   ]) => writeFileSync(routes, JSON.stringify({ routes: entries }));
   const save = () => writeFileSync(inventory, JSON.stringify({ sourceHead: 'fixture', packages: entries }));
   save(); saveRoutes();
-  const run = (mode: string, extras: string[] = [], env: Record<string, string> = {}) => spawnSync('bun', [script, '--mode', mode, '--source-root', source, '--evidence-root', evidence, '--inventory', inventory, '--expected-routes', routes, ...extras], { cwd: repo, encoding: 'utf8', env: { ...process.env, RIELA_COMPAT_CLI: cli, ...env } });
-  return { root, source, evidence, cli, pkg, entries, inventory, routes, saveRoutes, save, run };
+  const run = (mode: string, extras: string[] = [], env: Record<string, string> = {}) => { evidence = join(root, `evidence-${++invocation}`); return spawnSync('bun', [script, '--mode', mode, '--source-root', source, '--evidence-root', evidence, '--inventory', inventory, '--expected-routes', routes, ...extras], { cwd: repo, encoding: 'utf8', env: { ...process.env, RIELA_COMPAT_CLI: cli, ...env } }); };
+  return { root, source, get evidence() { return evidence; }, cli, pkg, entries, inventory, routes, saveRoutes, save, run };
 }
 
 describe('compatibility harness', () => {

@@ -3121,7 +3121,7 @@
     {
       "name": "noko-agentusage",
       "directory": "packages/noko-agentusage",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "kind": "workflow",
       "title": "noko-agentusage",
       "description": "Migrate Noko agent usage reporting and verify provider behavior.",
@@ -3154,11 +3154,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "45b32c1db29742577d9c46375098e138"
+        "value": "7a1dba1b8dc7875d528da1741d116933"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "3d6ea2dfb57523e6206ac429587d12e25199d699f3817b52d8283b652dc7698f"
+        "digest": "d1e6f41048e3a1bc9786cc035f2187502b127d88697a4a28575ce04bc6ab91c0"
       }
     },
     {

@@ -109,7 +109,7 @@ python3 -m unittest discover -s packages/opus-terra-design-and-implement-review-
 
 [tasks."package:check-compat-harness"]
 description = "Test compatibility harness route and asset assertions."
-run = "bun test ./.agents/skills/riela-package-release/scripts/check-package-compat.test.ts"
+run = "bun test ./.agents/skills/riela-package-release/scripts/check-package-compat.test.ts ./.agents/skills/riela-package-release/scripts/check-scratch-foreground.test.ts ./.agents/skills/riela-package-release/scripts/check-entrypoints.test.ts"
 
 [tasks."package:check-assets"]
 description = "Validate installed CLI usage and package documentation assets."
@@ -122,8 +122,10 @@ run = "bun .agents/skills/riela-package-release/scripts/check-package-compat.ts 
 [tasks."package:check-local-contracts"]
 description = "Run package-local compatibility and output contract tests."
 run = '''
+bun .agents/skills/riela-package-release/scripts/check-scratch.ts package-local-contracts sh -c '
 set -e
-contract_root=$(mktemp -d "$PWD/tmp/package-local-contracts.XXXXXX")
+contract_root="$RIELA_ATTEMPT_ROOT"
+checkout="$PWD"
 catalog="$contract_root/catalog"
 mkdir -p "$catalog" "$contract_root/isolated-project" "$contract_root/evidence"
 for workflow in packages/*/workflows/*/workflow.json; do
@@ -132,6 +134,8 @@ for workflow in packages/*/workflows/*/workflow.json; do
   workflow_id=${workflow_id##*/}
   cp -R "${workflow%/workflow.json}" "$catalog/$workflow_id"
 done
+cp -R "$checkout/packages" "$contract_root/isolated-project/packages"
+ln -s "$checkout/.git" "$contract_root/isolated-project/.git"
 export RIELA_COMPAT_CATALOG="$catalog"
 export RIELA_COMPAT_EVIDENCE_ROOT="$contract_root/evidence"
 export RIELA_COMPAT_CLI="${RIELA_COMPAT_CLI:-riela}"
@@ -140,8 +144,9 @@ for script in packages/*/tests/check-compat.ts packages/*/tests/check-output-con
   [ -f "$script" ] || continue
   package_id=${script#packages/}
   package_id=${package_id%%/*}
-  bun "$script" --evidence-root "$contract_root/$package_id"
+  (cd "$contract_root/isolated-project" && bun "$contract_root/isolated-project/$script" --evidence-root "$contract_root/$package_id")
 done
+'
 '''
 
 [tasks."check"]

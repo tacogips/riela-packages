@@ -1,7 +1,8 @@
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { basename, dirname, isAbsolute, join, relative, resolve } from 'node:path';
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { basename, dirname, join, relative, resolve } from 'node:path';
+import { validateEvidence, withAttempt, writeEvidence } from './check-scratch';
 
 type Mode = 'manifests' | 'workflows' | 'scenarios' | 'assets';
 type Package = { id: string; dir: string; manifest: any; workflows: Workflow[]; dependencies: string[] };
@@ -16,12 +17,9 @@ function option(name: string): string | undefined {
 }
 const mode = option('--mode') as Mode;
 if (!['manifests', 'workflows', 'scenarios', 'assets'].includes(mode)) throw Error('--mode must be manifests|workflows|scenarios|assets');
+const explicitEvidence = option('--evidence-root');
+function run(evidence: string, automatic: boolean): number {
 const source = resolve(option('--source-root') ?? repo);
-const evidenceBase = resolve(repo, 'tmp/registry-contract-migration/verification/compat-verification');
-if (option('--evidence-root') === undefined) mkdirSync(evidenceBase, { recursive: true });
-const evidence = resolve(option('--evidence-root') ?? mkdtempSync(join(evidenceBase, `${mode}-`)));
-if (relative(resolve(repo, 'tmp'), evidence).startsWith('..') || evidence === resolve(repo, 'tmp')) throw Error('evidence must be under repository tmp/');
-mkdirSync(evidence, { recursive: true });
 const cli = process.env.RIELA_COMPAT_CLI ?? 'riela';
 const inventoryPath = resolve(option('--inventory') ?? join(repo, 'impl-plans/active/riela-021-inventory.json'));
 const inventory = JSON.parse(readFileSync(inventoryPath, 'utf8'));
@@ -31,7 +29,7 @@ const sha = (value: Buffer | string) => createHash('sha256').update(value).diges
 function command(label: string, argv: string[], cwd = source) {
   const result = spawnSync(cli, argv, { cwd, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
   const log = join(evidence, `${String(records.length + 1).padStart(4, '0')}-${label.replace(/[^a-z0-9.-]/gi, '_')}.log`);
-  writeFileSync(log, `${result.stdout ?? ''}${result.stderr ?? ''}${result.error ? String(result.error) : ''}`);
+  writeEvidence(evidence, basename(log), `${result.stdout ?? ''}${result.stderr ?? ''}${result.error ? String(result.error) : ''}`);
   const record = { command: [cli, ...argv], cwd, exitCode: result.status ?? 127, log, label };
   records.push(record);
   if (record.exitCode !== 0) failures++;
@@ -71,6 +69,7 @@ const byPackage = new Map(packages.map(pkg => [pkg.id, pkg]));
 const workflows = packages.flatMap(pkg => pkg.workflows);
 const byWorkflow = new Map<string, Workflow>();
 for (const workflow of workflows) {
+  if (!/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(workflow.id) || workflow.id === '.' || workflow.id === '..') throw Error(`unsafe workflow ID: ${workflow.id}`);
   if (byWorkflow.has(workflow.id)) throw Error(`duplicate workflow ID: ${workflow.id}`);
   byWorkflow.set(workflow.id, workflow);
 }
@@ -138,7 +137,7 @@ const coverage = {
   workflows: workflows.map(w => ({ id: w.id, path: relative(source, w.dir), base: w.definition.extends?.workflowId ?? null, fixture: w.fixture ? relative(source, w.fixture) : null })),
   assets: readdirSync(join(source, 'packages'), { recursive: true }).filter((name: any) => typeof name === 'string' && /(SKILL\.md|AGENTS\.md|README\.md|EXPECTED_RESULTS\.md|addon\.json|\.mdc)$/i.test(name)),
 };
-writeFileSync(join(evidence, 'coverage.json'), JSON.stringify(coverage, null, 2) + '\n');
+writeEvidence(evidence, 'coverage.json', JSON.stringify(coverage, null, 2) + '\n');
 const cliVersion = command('version', ['--version']);
 function contains(actual: any, expected: any): boolean {
   if (Array.isArray(expected)) return Array.isArray(actual) && expected.length === actual.length && expected.every((item, index) => contains(actual[index], item));
@@ -146,12 +145,16 @@ function contains(actual: any, expected: any): boolean {
   return actual === expected;
 }
 
+function freshDirectory(name: string): string {
+  const path = join(evidence, name);
+  mkdirSync(path, { mode: 0o700 });
+  return validateEvidence(path);
+}
+
 function installCatalog() {
-  const install = join(evidence, 'isolated-project');
-  const catalog = join(evidence, 'catalog');
-  mkdirSync(install, { recursive: true });
-  mkdirSync(catalog, { recursive: true });
-  for (const workflow of workflows) cpSync(workflow.dir, join(catalog, workflow.id), { recursive: true });
+  const install = freshDirectory('isolated-project');
+  const catalog = freshDirectory('catalog');
+  for (const workflow of workflows) cpSync(workflow.dir, join(catalog, workflow.id), { recursive: true, errorOnExist: true, force: false });
   const installed = new Set<string>();
   function installPackage(pkg: Package) {
     if (installed.has(pkg.id)) return;
@@ -182,9 +185,12 @@ try {
       command(`validate-${workflow.id}`, ['workflow', 'validate', workflow.id, ...definition, '--scope', 'project', '--output', 'json'], install);
       command(`inspect-${workflow.id}`, ['workflow', 'inspect', workflow.id, ...definition, '--scope', 'project', '--output', 'json'], install);
     }
-    writeFileSync(join(evidence, 'installed-dependencies.json'), JSON.stringify({ installed, install, catalog }, null, 2) + '\n');
+    writeEvidence(evidence, 'installed-dependencies.json', JSON.stringify({ installed, install, catalog }, null, 2) + '\n');
   } else if (mode === 'scenarios') {
     const { install, catalog } = installCatalog();
+    const sessions = freshDirectory('sessions');
+    const artifacts = freshDirectory('artifacts');
+    let fixtureDir: string | undefined;
     const inherited = args.includes('--include-inherited');
     const selected = option('--workflow-list') ? JSON.parse(readFileSync(resolve(option('--workflow-list')!), 'utf8')) : workflows.filter(w => {
       let current = w;
@@ -226,10 +232,10 @@ try {
       if (workflow.id !== base.id && mock['workflow-output']?.payload?.workflowId === base.id) {
         mock['workflow-output'].payload.workflowId = workflow.id;
         executionFixture = join(evidence, 'fixtures', `${caseId}.json`);
-        mkdirSync(dirname(executionFixture), { recursive: true });
-        writeFileSync(executionFixture, JSON.stringify(mock, null, 2) + '\n');
+        fixtureDir ??= freshDirectory('fixtures');
+        writeEvidence(fixtureDir, basename(executionFixture), JSON.stringify(mock, null, 2) + '\n');
       }
-      const run = command(`scenario-${id}`, ['workflow', 'run', id, '--workflow-definition-dir', catalog, '--scope', 'project', '--working-dir', source, '--mock-scenario', executionFixture, '--session-store', join(evidence, 'sessions', caseId), '--artifact-root', join(evidence, 'artifacts', caseId), '--output', 'json'], install);
+      const run = command(`scenario-${id}`, ['workflow', 'run', id, '--workflow-definition-dir', catalog, '--scope', 'project', '--working-dir', install, '--mock-scenario', executionFixture, '--session-store', join(sessions, caseId), '--artifact-root', join(artifacts, caseId), '--output', 'json'], install);
       if (run.exitCode === 0) {
         try {
           const parsed = JSON.parse(run.output);
@@ -297,7 +303,15 @@ try {
   failures++;
   records.push({ label: 'harness-error', exitCode: 1, error: String(error) });
 }
-writeFileSync(join(evidence, 'commands.json'), JSON.stringify({ mode, cliVersion: cliVersion.output.trim(), records }, null, 2) + '\n');
-writeFileSync(join(evidence, 'baseline.json'), JSON.stringify({ mode, sourceIdentity: coverage.sourceIdentity, failures, results: records.filter(r => r.exitCode !== 0) }, null, 2) + '\n');
-console.log(JSON.stringify({ mode, packages: packages.length, workflows: workflows.length, failures, evidence }));
-process.exit(failures ? 1 : 0);
+writeEvidence(evidence, 'commands.json', JSON.stringify({ mode, cliVersion: cliVersion.output.trim(), records }, null, 2) + '\n');
+writeEvidence(evidence, 'baseline.json', JSON.stringify({ mode, sourceIdentity: coverage.sourceIdentity, failures, results: records.filter(r => r.exitCode !== 0) }, null, 2) + '\n');
+console.log(JSON.stringify({ mode, packages: packages.length, workflows: workflows.length, failures, ...(!automatic || failures ? { evidence } : {}) }));
+return failures ? 1 : 0;
+}
+try {
+  if (explicitEvidence !== undefined) process.exitCode = run(validateEvidence(explicitEvidence), false);
+  else withAttempt(`compat-${mode}`, directory => run(directory, true));
+} catch (error) {
+  console.error(error);
+  process.exitCode = 1;
+}
