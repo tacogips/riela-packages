@@ -3379,7 +3379,7 @@
     {
       "name": "odin-followup-gauge-parity",
       "directory": "packages/odin-followup-gauge-parity",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "workflow",
       "title": "odin-followup-gauge-parity",
       "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3412,11 +3412,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "e782d95571cc297d4112d0b2613cc659"
+        "value": "28969a3670222b11b311db2a3c1ac7e5"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "8c038a575919d1ca72197a39f78cbeed9f624456ad930aa174e4b8536f9c845e"
+        "digest": "294cb2a8f240fde04f39acffcf23e23b4b106c5576ea85f845b9bc0dd50ba154"
       }
     },
     {
