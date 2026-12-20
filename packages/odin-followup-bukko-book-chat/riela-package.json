@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-bukko-book-chat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "title": "odin-followup-bukko-book-chat",
   "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "1976ce9d8e567faba91b8df14d09e39f",
+  "checksum": "13758188b155ad4d9fad31513e1f857a",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-bukko-book-chat",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "0873c3b2161e34fa1207c4d081f7172c42559f032d4c7bca3e912d8f885c1d92"
+    "digest": "e6abed351d27492378e485e3d8a4497c0435a74805b287ff9b9875d03aa35f86"
   }
 }
