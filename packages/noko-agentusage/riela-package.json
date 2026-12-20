@@ -1,6 +1,6 @@
 {
   "name": "noko-agentusage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "noko-agentusage",
   "description": "Migrate Noko agent usage reporting and verify provider behavior.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "35fdce3bc31590aaf3bdd6feb46f2a15",
+  "checksum": "45b32c1db29742577d9c46375098e138",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/noko-agentusage",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "aa566300c655af01a33f42610a7396d154e80c72edb2a07f019a2aac179d68af"
+    "digest": "3d6ea2dfb57523e6206ac429587d12e25199d699f3817b52d8283b652dc7698f"
   }
 }

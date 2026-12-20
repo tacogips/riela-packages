@@ -3121,7 +3121,7 @@
     {
       "name": "noko-agentusage",
       "directory": "packages/noko-agentusage",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "workflow",
       "title": "noko-agentusage",
       "description": "Migrate Noko agent usage reporting and verify provider behavior.",
@@ -3154,17 +3154,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "35fdce3bc31590aaf3bdd6feb46f2a15"
+        "value": "45b32c1db29742577d9c46375098e138"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "aa566300c655af01a33f42610a7396d154e80c72edb2a07f019a2aac179d68af"
+        "digest": "3d6ea2dfb57523e6206ac429587d12e25199d699f3817b52d8283b652dc7698f"
       }
     },
     {
       "name": "odin-followup-bukko-book-chat",
       "directory": "packages/odin-followup-bukko-book-chat",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-bukko-book-chat",
       "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
@@ -3197,17 +3197,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "13758188b155ad4d9fad31513e1f857a"
+        "value": "1f697b8f628a889ae0e092e16a36cd7e"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "e6abed351d27492378e485e3d8a4497c0435a74805b287ff9b9875d03aa35f86"
+        "digest": "c3b1912aabe1002e77806fb862c05a1640a2c4c0757bb43dd50dd1c14fecce0c"
       }
     },
     {
       "name": "odin-followup-bukko-graph-camera",
       "directory": "packages/odin-followup-bukko-graph-camera",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-bukko-graph-camera",
       "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
@@ -3240,17 +3240,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "5e8d298e0665e44056b84023ec408b44"
+        "value": "c2a37e2702a42d7007a8ac7b8374b097"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "898f78cdadc6e11a846775485aa8b44ef86bda082bca54951456f3f25443dc11"
+        "digest": "1cee7fce743b36f8b709865a4ab3fc4ce61e6c855153d0fb1fee39a9990b32cd"
       }
     },
     {
       "name": "odin-followup-bukko-parity",
       "directory": "packages/odin-followup-bukko-parity",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-bukko-parity",
       "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3283,17 +3283,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "0ff3640617899a18e426b7ddec18b036"
+        "value": "b9dd606f9167a5bf169271b369d9f14e"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "d849b91d12e1bbf225ac079bb1493adfccff623f3f80069ff05684ec27d53de2"
+        "digest": "66f7c338a09aaaf840011f12a0cbeed7e856d1f78dcc3f4ae241d0050c21798d"
       }
     },
     {
       "name": "odin-followup-emaki-parity",
       "directory": "packages/odin-followup-emaki-parity",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-emaki-parity",
       "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3326,17 +3326,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "db8800a5cd72a99d3fd90c4a3f976b73"
+        "value": "d3ba3a3d0b6431d5e1087e3c8be661a4"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "a3b44f9bece27a949dadf266bbd2d699536ea1174d55a100d5a168939b4e43b9"
+        "digest": "6afe830490e277f009748db59a62010ec4fdb0b7e1147d2141abbe3f1b825faf"
       }
     },
     {
       "name": "odin-followup-gauge-bundle",
       "directory": "packages/odin-followup-gauge-bundle",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-gauge-bundle",
       "description": "Build and verify the AI Usage Gauge macOS app bundle.",
@@ -3369,17 +3369,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "0ed70eaf586c227c5af26280e8271b49"
+        "value": "ce89aab3282397f902f5a04a15a8ad82"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "079072d44f2288e43a7f373fad8028dd7118f7b688f3c6b0211f8d9c057f80a0"
+        "digest": "cee87e493a8e2674f4c69dda717a570f3d978a5b1f1678261a47700adf07d361"
       }
     },
     {
       "name": "odin-followup-gauge-parity",
       "directory": "packages/odin-followup-gauge-parity",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "kind": "workflow",
       "title": "odin-followup-gauge-parity",
       "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3412,17 +3412,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "a5c14a382c8e0dcf06ff68c3bbc2123a"
+        "value": "d21a1bccc19f8f40ee28d416ef20a6a1"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "931e77da58f9cc15cc4006b69150531050af7935ca75781a8b945a9f11f16f76"
+        "digest": "9597618ac3cbc0b380e42bc6b64f4c8921f34a9f500938d259a3e3b09a52b412"
       }
     },
     {
       "name": "odin-followup-gauge-projection",
       "directory": "packages/odin-followup-gauge-projection",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-gauge-projection",
       "description": "Preserve model identity in AI Usage Gauge projections.",
@@ -3455,17 +3455,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "3899f1d32540f235c60a4afa527fc26d"
+        "value": "2874256415718ec202f9f9b85d8bee38"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "d53eb6730be985aba8b718b9b4c0ff1e44c80662a028092627935ef49c8a73ca"
+        "digest": "28a95d0b9d1e69265b2134dae407983bc9658de4f9f37203df5c5b75813345f2"
       }
     },
     {
       "name": "odin-followup-gekko-picking",
       "directory": "packages/odin-followup-gekko-picking",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-gekko-picking",
       "description": "Implement and verify Gekko point and stroke picking.",
@@ -3498,17 +3498,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "b5e80b258e05ab3b27f15e7da6d1d7b6"
+        "value": "73efa304120e9bfb535a02cc9e8d8ca2"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "6bb46273900a5196b1d7cf2edce779a6d4247cbec3debda962f857e74f4f2052"
+        "digest": "ba4f7f389560348ede5a35930b2976eb54e80f943f4e251168d4726e2a1bf7d8"
       }
     },
     {
       "name": "odin-followup-neko-input",
       "directory": "packages/odin-followup-neko-input",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-neko-input",
       "description": "Verify streaming terminal input decoding in Neko.",
@@ -3541,17 +3541,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "4bc49e0eea1b2a3dde472e9a7f8a29b5"
+        "value": "5a95b47986d25596c7b2496fd3fff256"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "bb370c17dd5c4bfc4aea529aaeed95ea4b4854c621c651f4775b45e0570c74fe"
+        "digest": "5a35c214589ee28d5c6f2b9da5fb4e575b4f23f6fa90fe43a85fd39c589e0f76"
       }
     },
     {
       "name": "odin-followup-nodetto-app",
       "directory": "packages/odin-followup-nodetto-app",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-nodetto-app",
       "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
@@ -3584,17 +3584,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "505d12c9b312eb71cd697d9295963785"
+        "value": "4c637ecdab401feadf82b9bbd82db3b7"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "9cff7061377cfffc4b95c6fd7eed832a2cee03e409f20a0281c3b0522a6f885a"
+        "digest": "5541e8b68a1290a4ddf4fdaf1a6f78106da8c8e790029d6cd2d9175b33807edc"
       }
     },
     {
       "name": "odin-followup-noko-parity",
       "directory": "packages/odin-followup-noko-parity",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-noko-parity",
       "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3627,17 +3627,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "2a5876c26a64bde765a6afaa73540665"
+        "value": "537f9a4b2e35ca878f4e84a844cfcbd6"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "e09e6bb213ff2f9271cdfff9c4b5a842e08a30a82da7274458bb86e8b70c1172"
+        "digest": "4e350db7dda89a613cc67f4baeb2a5c6f74b5b9ccaa94e78752ceaba4e9f9cb1"
       }
     },
     {
       "name": "odin-followup-pdf-window",
       "directory": "packages/odin-followup-pdf-window",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-pdf-window",
       "description": "Verify native PDF embedding in the Emaki rich editor.",
@@ -3670,17 +3670,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "1bd0f2d2deb4f4426db637e0c78b2799"
+        "value": "84bb8e9f400fadf8e6b7dbb715940666"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "c4fdcd722b0e6c0c1f48801f6237bf0590120e94666517e4414b72e856c603aa"
+        "digest": "41bc7fad038363b391b41db759fb6b39565287d4eddae19665094f3262d99b8a"
       }
     },
     {
       "name": "odin-followup-rich-lasso",
       "directory": "packages/odin-followup-rich-lasso",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "kind": "workflow",
       "title": "odin-followup-rich-lasso",
       "description": "Port editable rich text lasso selection to Emaki.",
@@ -3713,11 +3713,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "8ad76d433c4b15449d25cc7efffe4463"
+        "value": "786f10c91ded64cfbfc254f7e9f6ebbf"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "f9775f496b487444cd87ea7d7274b98f2e555dba4e2188a3ce8c01c5f21052c4"
+        "digest": "7a149d8240f21670684e262b433620a596f099d6a42f2642293d3189721917af"
       }
     },
     {
@@ -4104,7 +4104,7 @@
     {
       "name": "workspace-host",
       "directory": "packages/workspace-host",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "workflow",
       "title": "workspace-host",
       "description": "Compose and verify the Emaki native multipane workspace.",
@@ -4137,11 +4137,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "7bfb81ac1e2e59b5b1b91c8678454594"
+        "value": "94a47024635aaa977de9286314716b02"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "7c1342cec1ad2d81f2206300d0ae467a100eee70f14872bcfa6fd843d1cc76bc"
+        "digest": "14377e709a0fe8a3d6d16ce51526cad83b0008fec56e36454ff6963f98873ed9"
       }
     }
   ]

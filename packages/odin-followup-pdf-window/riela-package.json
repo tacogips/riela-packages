@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-pdf-window",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "title": "odin-followup-pdf-window",
   "description": "Verify native PDF embedding in the Emaki rich editor.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "1bd0f2d2deb4f4426db637e0c78b2799",
+  "checksum": "84bb8e9f400fadf8e6b7dbb715940666",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-pdf-window",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "c4fdcd722b0e6c0c1f48801f6237bf0590120e94666517e4414b72e856c603aa"
+    "digest": "41bc7fad038363b391b41db759fb6b39565287d4eddae19665094f3262d99b8a"
   }
 }

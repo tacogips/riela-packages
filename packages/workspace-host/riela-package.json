@@ -1,6 +1,6 @@
 {
   "name": "workspace-host",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "workspace-host",
   "description": "Compose and verify the Emaki native multipane workspace.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "7bfb81ac1e2e59b5b1b91c8678454594",
+  "checksum": "94a47024635aaa977de9286314716b02",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/workspace-host",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "7c1342cec1ad2d81f2206300d0ae467a100eee70f14872bcfa6fd843d1cc76bc"
+    "digest": "14377e709a0fe8a3d6d16ce51526cad83b0008fec56e36454ff6963f98873ed9"
   }
 }

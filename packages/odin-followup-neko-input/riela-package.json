@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-neko-input",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "title": "odin-followup-neko-input",
   "description": "Verify streaming terminal input decoding in Neko.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "4bc49e0eea1b2a3dde472e9a7f8a29b5",
+  "checksum": "5a95b47986d25596c7b2496fd3fff256",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-neko-input",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "bb370c17dd5c4bfc4aea529aaeed95ea4b4854c621c651f4775b45e0570c74fe"
+    "digest": "5a35c214589ee28d5c6f2b9da5fb4e575b4f23f6fa90fe43a85fd39c589e0f76"
   }
 }
