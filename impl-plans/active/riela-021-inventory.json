@@ -1484,6 +1484,247 @@
           "extends": null
         }
       ]
+    },
+    {
+      "packagePath": "packages/noko-agentusage",
+      "manifestPath": "packages/noko-agentusage/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/noko-agentusage/workflows/noko-agentusage/workflow.json",
+          "workflowId": "noko-agentusage",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-bukko-book-chat",
+      "manifestPath": "packages/odin-followup-bukko-book-chat/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/workflow.json",
+          "workflowId": "odin-followup-bukko-book-chat",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-bukko-graph-camera",
+      "manifestPath": "packages/odin-followup-bukko-graph-camera/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/workflow.json",
+          "workflowId": "odin-followup-bukko-graph-camera",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-bukko-parity",
+      "manifestPath": "packages/odin-followup-bukko-parity/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/workflow.json",
+          "workflowId": "odin-followup-bukko-parity",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-emaki-parity",
+      "manifestPath": "packages/odin-followup-emaki-parity/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/workflow.json",
+          "workflowId": "odin-followup-emaki-parity",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-gauge-bundle",
+      "manifestPath": "packages/odin-followup-gauge-bundle/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/workflow.json",
+          "workflowId": "odin-followup-gauge-bundle",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-gauge-parity",
+      "manifestPath": "packages/odin-followup-gauge-parity/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/workflow.json",
+          "workflowId": "odin-followup-gauge-parity",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-gauge-projection",
+      "manifestPath": "packages/odin-followup-gauge-projection/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/workflow.json",
+          "workflowId": "odin-followup-gauge-projection",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-gekko-picking",
+      "manifestPath": "packages/odin-followup-gekko-picking/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/workflow.json",
+          "workflowId": "odin-followup-gekko-picking",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-neko-input",
+      "manifestPath": "packages/odin-followup-neko-input/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/workflow.json",
+          "workflowId": "odin-followup-neko-input",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-nodetto-app",
+      "manifestPath": "packages/odin-followup-nodetto-app/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/workflow.json",
+          "workflowId": "odin-followup-nodetto-app",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-noko-parity",
+      "manifestPath": "packages/odin-followup-noko-parity/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/workflow.json",
+          "workflowId": "odin-followup-noko-parity",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-pdf-window",
+      "manifestPath": "packages/odin-followup-pdf-window/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/workflow.json",
+          "workflowId": "odin-followup-pdf-window",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/odin-followup-rich-lasso",
+      "manifestPath": "packages/odin-followup-rich-lasso/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/workflow.json",
+          "workflowId": "odin-followup-rich-lasso",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/workspace-host",
+      "manifestPath": "packages/workspace-host/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/workspace-host/workflows/workspace-host/workflow.json",
+          "workflowId": "workspace-host",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/fable-claude-sonnet-design-and-implement-review-loop",
+      "manifestPath": "packages/fable-claude-sonnet-design-and-implement-review-loop/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/fable-claude-sonnet-design-and-implement-review-loop/workflows/fable-claude-sonnet-design-and-implement-review-loop/workflow.json",
+          "workflowId": "fable-claude-sonnet-design-and-implement-review-loop",
+          "extends": {
+            "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+            "stringReplacements": {
+              "gemini-neon-terra-design-and-implement-review-loop": "fable-claude-sonnet-design-and-implement-review-loop",
+              "GPT-6.1 Terra": "Claude Sonnet 5.5",
+              "Terra": "Sonnet",
+              "gpt-6.1-terra": "claude-sonnet-5-5",
+              "Gemini 4 Neon": "Claude Fable 5",
+              "Neon": "Fable",
+              "gemini-4-neon": "claude-fable-5",
+              "antigravity-agent": "claude-code-agent"
+            },
+            "nodePatch": {
+              "step6-implement": {
+                "executionBackend": "claude-code-agent",
+                "model": "claude-sonnet-5-5"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/gemini-neon-claude-sonnet-design-and-implement-review-loop",
+      "manifestPath": "packages/gemini-neon-claude-sonnet-design-and-implement-review-loop/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/gemini-neon-claude-sonnet-design-and-implement-review-loop/workflows/gemini-neon-claude-sonnet-design-and-implement-review-loop/workflow.json",
+          "workflowId": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
+          "extends": {
+            "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+            "stringReplacements": {
+              "gemini-neon-terra-design-and-implement-review-loop": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
+              "GPT-6.1 Terra": "Claude Sonnet 5.5",
+              "Terra": "Sonnet",
+              "gpt-6.1-terra": "claude-sonnet-5-5"
+            },
+            "nodePatch": {
+              "step6-implement": {
+                "executionBackend": "claude-code-agent",
+                "model": "claude-sonnet-5-5"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/gemini-neon-terra-design-and-implement-review-loop",
+      "manifestPath": "packages/gemini-neon-terra-design-and-implement-review-loop/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/workflow.json",
+          "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+          "extends": null
+        }
+      ]
+    },
+    {
+      "packagePath": "packages/neon-opus-terra-optimization-loop",
+      "manifestPath": "packages/neon-opus-terra-optimization-loop/riela-package.json",
+      "workflows": [
+        {
+          "path": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/workflow.json",
+          "workflowId": "neon-opus-terra-optimization-loop",
+          "extends": null
+        }
+      ]
     }
   ],
   "agentNodes": [
@@ -3933,6 +4174,2058 @@
         "workflow-output"
       ],
       "conditionalConsumers": []
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-design.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-design-review.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "proof-gate",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-implement.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-test.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-review.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "noko-agentusage",
+      "nodePath": "packages/noko-agentusage/workflows/noko-agentusage/nodes/node-design-revision.json",
+      "promptPath": "packages/noko-agentusage/workflows/noko-agentusage/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-book-chat",
+      "nodePath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-bukko-book-chat/workflows/odin-followup-bukko-book-chat/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-graph-camera",
+      "nodePath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-bukko-graph-camera/workflows/odin-followup-bukko-graph-camera/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-bukko-parity",
+      "nodePath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-bukko-parity/workflows/odin-followup-bukko-parity/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-emaki-parity",
+      "nodePath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-emaki-parity/workflows/odin-followup-emaki-parity/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-bundle",
+      "nodePath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-gauge-bundle/workflows/odin-followup-gauge-bundle/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-parity",
+      "nodePath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-gauge-parity/workflows/odin-followup-gauge-parity/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gauge-projection",
+      "nodePath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-gauge-projection/workflows/odin-followup-gauge-projection/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-gekko-picking",
+      "nodePath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-gekko-picking/workflows/odin-followup-gekko-picking/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-neko-input",
+      "nodePath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-neko-input/workflows/odin-followup-neko-input/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-nodetto-app",
+      "nodePath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-nodetto-app/workflows/odin-followup-nodetto-app/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-noko-parity",
+      "nodePath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-noko-parity/workflows/odin-followup-noko-parity/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-pdf-window",
+      "nodePath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-pdf-window/workflows/odin-followup-pdf-window/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-design.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-design-review.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-implement.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-test.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-review.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "odin-followup-rich-lasso",
+      "nodePath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/nodes/node-design-revision.json",
+      "promptPath": "packages/odin-followup-rich-lasso/workflows/odin-followup-rich-lasso/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-design.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/design.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-design-review.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "design-review",
+          "nodeId": "design-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "implement",
+              "label": "approved"
+            },
+            {
+              "toStepId": "design-revision",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-implement.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-test.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/test.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "test"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-review.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "review",
+          "nodeId": "review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "accepted",
+              "label": "approved"
+            },
+            {
+              "toStepId": "implement",
+              "label": "!(approved)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "workspace-host",
+      "nodePath": "packages/workspace-host/workflows/workspace-host/nodes/node-design-revision.json",
+      "promptPath": "packages/workspace-host/workflows/workspace-host/prompts/design-revision.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": false,
+      "steps": [
+        "design-revision"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-riela-manager.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/riela-manager.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "riela-manager"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step1-issue-intake.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step1-issue-intake.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step1-issue-intake"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step2-design-doc-update.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step2-design-doc-update.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "step2-design-doc-update"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step3-design-review.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step3-design-review.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step3-design-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "step3-design-review",
+          "nodeId": "step3-design-review",
+          "description": "Review the design update and return to Step 2 when any high or mid finding exists.",
+          "role": "worker",
+          "loop": {
+            "role": "gate",
+            "gateId": "design-review",
+            "evidenceTags": [
+              "design-review",
+              "blocking-findings"
+            ],
+            "recordsVerification": true
+          },
+          "transitions": [
+            {
+              "toStepId": "step2-design-doc-update",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "step4-impl-plan-create",
+              "label": "!(needs_revision)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step4-impl-plan-create.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step4-impl-plan-create.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "step4-impl-plan-create"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step5-impl-plan-review.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step5-impl-plan-review.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step5-impl-plan-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "step5-impl-plan-review",
+          "nodeId": "step5-impl-plan-review",
+          "description": "Review the implementation plan and final design-plan consistency, then return to the correct authoring step when blocking findings exist.",
+          "role": "worker",
+          "loop": {
+            "role": "gate",
+            "gateId": "implementation-plan-review",
+            "evidenceTags": [
+              "implementation-plan-review",
+              "blocking-findings"
+            ],
+            "recordsVerification": true
+          },
+          "transitions": [
+            {
+              "toStepId": "step2-design-doc-update",
+              "label": "needs_design_revision"
+            },
+            {
+              "toStepId": "step4-impl-plan-create",
+              "label": "needs_revision && !(needs_design_revision)"
+            },
+            {
+              "toStepId": "step9-commit-message",
+              "label": "planning_only && !(needs_design_revision || needs_revision)"
+            },
+            {
+              "toStepId": "plan-checkpoint",
+              "label": "!(planning_only || needs_design_revision || needs_revision)"
+            }
+          ],
+          "timeoutMs": 14400000
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step6-implement.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step6-implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "danger-full-access",
+      "hasSchema": true,
+      "steps": [
+        "step6-implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step6-test-integrity-check.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step6-test-integrity-check.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step6-test-integrity-check"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "step6-test-integrity-check",
+          "nodeId": "step6-test-integrity-check",
+          "description": "Check the implementation for inappropriate test deletion, weakened assertions, test-only hacks, skipped coverage, and other verification integrity regressions.",
+          "role": "worker",
+          "loop": {
+            "role": "gate",
+            "gateId": "test-integrity-review",
+            "evidenceTags": [
+              "test-integrity",
+              "verification"
+            ],
+            "recordsVerification": true
+          },
+          "transitions": [
+            {
+              "toStepId": "step6-implement",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "step7-adversarial-review",
+              "label": "!(needs_revision)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step7-adversarial-review.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step7-adversarial-review.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step7-adversarial-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "step7-adversarial-review",
+          "nodeId": "step7-adversarial-review",
+          "description": "Perform the single material-issue adversarial review of implementation changes for failure modes, misuse paths, misleading success states, and verification loopholes.",
+          "role": "worker",
+          "loop": {
+            "role": "gate",
+            "gateId": "adversarial-implementation-review",
+            "evidenceTags": [
+              "adversarial-review",
+              "blocking-findings"
+            ],
+            "recordsVerification": true
+          },
+          "transitions": [
+            {
+              "toStepId": "step6-implement",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "branch-evidence",
+              "label": "!(needs_revision)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step7b-e2e-evidence.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step7b-e2e-evidence.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step7b-e2e-evidence"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step8-docs-refresh.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step8-docs-refresh.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "step8-docs-refresh"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-step9-commit-message.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/step9-commit-message.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "step9-commit-message"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "step9-commit-message",
+          "nodeId": "step9-commit-message",
+          "description": "Check completion for issue-resolution and prepare commit evidence; planning-only preserves active plans.",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "step8-docs-refresh",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "step10-git-commit",
+              "label": "!(needs_revision)"
+            }
+          ],
+          "loop": {
+            "role": "gate",
+            "gateId": "implementation-plan-completion-check",
+            "evidenceTags": [
+              "implementation-plan",
+              "completion-check"
+            ],
+            "recordsVerification": true
+          }
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-workflow-output.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/workflow-output.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": false,
+      "steps": [
+        "workflow-output"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-plan-checkpoint.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/plan-checkpoint.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "plan-checkpoint"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "plan-checkpoint",
+          "nodeId": "plan-checkpoint",
+          "description": "Prepare the accepted design and plan checkpoint without staging unrelated changes.",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "plan-contract-validate",
+              "label": "!(checkpoint_blocked)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-branch-evidence.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/branch-evidence.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "branch-evidence"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-implementation-blocked-output.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/implementation-blocked-output.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "implementation-blocked-output"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-reconcile-implementations.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/reconcile-implementations.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "danger-full-access",
+      "hasSchema": true,
+      "steps": [
+        "reconcile-implementations"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-integration-review.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/integration-review.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "integration-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "integration-review",
+          "nodeId": "integration-review",
+          "description": "Independently verify retained plan behavior and repairs before another wave or finalization.",
+          "role": "worker",
+          "sessionPolicy": {
+            "mode": "reuse",
+            "inheritFromStepId": "step2-design-doc-update"
+          },
+          "loop": {
+            "role": "gate",
+            "gateId": "integration-review",
+            "evidenceTags": [
+              "integration-review",
+              "blocking-findings",
+              "verification"
+            ],
+            "recordsVerification": true
+          },
+          "transitions": [
+            {
+              "toStepId": "dispatch-plans",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "dispatch-plans",
+              "label": "!(needs_revision) && plans_remaining"
+            },
+            {
+              "toStepId": "step7b-e2e-evidence",
+              "label": "!(needs_revision || plans_remaining)"
+            }
+          ],
+          "timeoutMs": 14400000
+        }
+      ]
+    },
+    {
+      "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
+      "nodePath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/nodes/node-base-branch-integrate.json",
+      "promptPath": "packages/gemini-neon-terra-design-and-implement-review-loop/workflows/gemini-neon-terra-design-and-implement-review-loop/prompts/base-branch-integrate.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "danger-full-access",
+      "hasSchema": true,
+      "steps": [
+        "base-branch-integrate"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "neon-opus-terra-optimization-loop",
+      "nodePath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/nodes/neon-audit.json",
+      "promptPath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/prompts/neon-audit.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "neon-audit"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "neon-audit",
+          "nodeId": "neon-audit",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "opus-design",
+              "label": "!(all_done)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workflowId": "neon-opus-terra-optimization-loop",
+      "nodePath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/nodes/opus-design.json",
+      "promptPath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/prompts/opus-design.md",
+      "executionBackend": "claude-code-agent",
+      "agentSandbox": "workspace-write",
+      "hasSchema": true,
+      "steps": [
+        "opus-design"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "neon-opus-terra-optimization-loop",
+      "nodePath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/nodes/terra-implement.json",
+      "promptPath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/prompts/terra-implement.md",
+      "executionBackend": "codex-agent",
+      "agentSandbox": "danger-full-access",
+      "hasSchema": true,
+      "steps": [
+        "terra-implement"
+      ],
+      "conditionalConsumers": []
+    },
+    {
+      "workflowId": "neon-opus-terra-optimization-loop",
+      "nodePath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/nodes/neon-review.json",
+      "promptPath": "packages/neon-opus-terra-optimization-loop/workflows/neon-opus-terra-optimization-loop/prompts/neon-review.md",
+      "executionBackend": "antigravity-agent",
+      "agentSandbox": "read-only",
+      "hasSchema": true,
+      "steps": [
+        "neon-review"
+      ],
+      "conditionalConsumers": [
+        {
+          "id": "neon-review",
+          "nodeId": "neon-review",
+          "role": "worker",
+          "transitions": [
+            {
+              "toStepId": "terra-implement",
+              "label": "needs_revision"
+            },
+            {
+              "toStepId": "neon-audit",
+              "label": "!(needs_revision) && continue_loop"
+            }
+          ]
+        }
+      ]
     }
   ],
   "note": "Static source inventory, not validation results. Re-read prompts and consumers before edits; reconcile current inventory against this checkpoint."

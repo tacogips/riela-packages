@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-pdf-window",
+  "version": "0.1.0",
+  "title": "odin-followup-pdf-window",
+  "description": "Verify native PDF embedding in the Emaki rich editor.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "49871608241aa2e3b1eed0d135da67ab",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-pdf-window",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-pdf-window",
+    "description": "Verify native PDF embedding in the Emaki rich editor.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "d8ef1fb091857fd92828fb708f0d6b6957e9a7da7cc5810d3e34302d862a70af"
+  }
+}

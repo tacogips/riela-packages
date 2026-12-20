@@ -1,0 +1,5 @@
+Revise the existing design using the latest proof or review findings. Preserve resolved decisions and address all outstanding findings.
+Read .riela/workflows/workspace-host/README.md and the historical sources it names. Work only in odin/workspace_host. Write design.md, proofs/Workspace.lean and workspace.qnt before implementation. Include executable proof dependencies, public API and ownership, numerical domain, explicit error policy, evidence plan and the consumer handoff. Resolve each prior design-review.md finding. On proof retries inspect .raven/workspace-host-prove.log. The command step runs the proof audit and Quint type check. Do not write production code or claim results you have not seen.
+
+Use only your assigned Codex model. Never launch other agents, commit, push, or edit workflow routing. Keep existing verification and negative controls. Preserve unrelated changes. Follow the step output schema exactly.
+Continue from the current checkout. Inspect existing work and prior review findings. Preserve a valid reviewed design and proofs when they still meet the requirements.

@@ -1,0 +1,136 @@
+{
+  "workflowId": "odin-followup-pdf-window",
+  "description": "Connect the existing Emaki pdf_bridge to editable native rich_editor.run_window. Expose a public window entry point that accepts an element_host.Provider from Bukko. Keep the editor independent of PDF types, retain the plain editor and read-only paths, and use the same Gekko command, pass, painter, completion and teardown as ordinary frames. Avoid uploading or remounting unchanged PDFs on typing, scrolling or selection. Reject stale frames when PDF keys change and release providers exactly once after safe draining. Cover initialization failure, missing resources, replacement, GPU failure, shutdown, and real Metal offscreen rendering of a PDF alongside editable text using the production path. Use existing bridge fixtures and extend Lean and Quint for new lifetime decisions. Keep this work in the Emaki checkout, no dependency changes or external services. Add a focused mise task test:pdf-window. Check source and logs for actual results.",
+  "defaults": {
+    "maxLoopIterations": 200,
+    "nodeTimeoutMs": 3600000
+  },
+  "entryStepId": "design",
+  "nodes": [
+    {
+      "id": "design",
+      "nodeFile": "nodes/node-design.json"
+    },
+    {
+      "id": "design-review",
+      "nodeFile": "nodes/node-design-review.json"
+    },
+    {
+      "id": "implement",
+      "nodeFile": "nodes/node-implement.json"
+    },
+    {
+      "id": "test",
+      "nodeFile": "nodes/node-test.json"
+    },
+    {
+      "id": "verify",
+      "nodeFile": "nodes/node-verify.json"
+    },
+    {
+      "id": "review",
+      "nodeFile": "nodes/node-review.json"
+    },
+    {
+      "id": "accepted",
+      "nodeFile": "nodes/node-accepted.json"
+    },
+    {
+      "id": "design-revision",
+      "nodeFile": "nodes/node-design-revision.json"
+    }
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "nodeId": "design",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    },
+    {
+      "id": "design-review",
+      "nodeId": "design-review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "implement",
+          "label": "approved"
+        },
+        {
+          "toStepId": "design-revision",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "nodeId": "implement",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "test"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "nodeId": "test",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "verify"
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "nodeId": "verify",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "review",
+          "label": "passed"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(passed)"
+        }
+      ],
+      "timeoutMs": 43200000
+    },
+    {
+      "id": "review",
+      "nodeId": "review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "accepted",
+          "label": "approved"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "accepted",
+      "nodeId": "accepted",
+      "role": "worker"
+    },
+    {
+      "id": "design-revision",
+      "nodeId": "design-revision",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    }
+  ]
+}

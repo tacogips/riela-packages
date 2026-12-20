@@ -1,5 +1,5 @@
 import { strict as assert } from 'node:assert';
-import { readFileSync, readdirSync, mkdtempSync, cpSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, mkdtempSync, cpSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
@@ -12,6 +12,7 @@ const scratch = mkdtempSync(join(root, 'tmp', 'compact-regression.'));
 const catalog = join(scratch, 'workflows');
 mkdirSync(catalog);
 for (const id of readdirSync(join(root, 'packages'))) {
+  if (!existsSync(join(root, "packages", id, "riela-package.json"))) continue;
   const dir = join(root, 'packages', id, 'workflows');
   try {
     for (const workflow of readdirSync(dir)) cpSync(join(dir, workflow), join(catalog, workflow), { recursive: true });
@@ -141,7 +142,7 @@ assert.equal(dispatchProjection.status, 0, dispatchProjection.stderr);
 const dispatchProjectionOutput = JSON.parse(dispatchProjection.stdout);
 assert.deepEqual(dispatchProjectionOutput.payload.implementationItems.map((item: any) => item.planId), ['a', 'b']);
 assert.deepEqual(dispatchProjectionOutput.payload.implementationItems.map((item: any) => item.acceptedPlanIds), [['a'], ['a']]);
-assert.deepEqual(dispatchProjectionOutput.payload.implementationItems[1].trackedPaths, ['b.txt', 'shared.txt']);
+assert.deepEqual(dispatchProjectionOutput.payload.implementationItems[1].trackedPaths, ['b.txt', 'impl-plans/active/b.md', 'shared.txt']);
 assert.deepEqual(dispatchProjectionOutput.payload.implementationItems.map((item: any) => item.artifactRoots), [[], []]);
 assert.equal(dispatchProjectionOutput.payload.implementationItems[0].reviewContext.issueReference, 'comm-1: Deterministic dispatch');
 assert.equal(dispatchProjectionOutput.payload.manifestPath, 'impl-plans/active/mock-dispatch.json');

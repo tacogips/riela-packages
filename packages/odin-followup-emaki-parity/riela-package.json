@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-emaki-parity",
+  "version": "0.1.0",
+  "title": "odin-followup-emaki-parity",
+  "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "1b368d8c42dc1f68876317b04a27a272",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-emaki-parity",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-emaki-parity",
+    "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "99b51420aff49b37e710a84bbb1663f82f1e009d4ef3cc2780530145eb9497a7"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "noko-agentusage",
+  "version": "0.1.0",
+  "title": "noko-agentusage",
+  "description": "Migrate Noko agent usage reporting and verify provider behavior.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "35fdce3bc31590aaf3bdd6feb46f2a15",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/noko-agentusage",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "noko-agentusage",
+    "description": "Migrate Noko agent usage reporting and verify provider behavior.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "aa566300c655af01a33f42610a7396d154e80c72edb2a07f019a2aac179d68af"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-neko-input",
+  "version": "0.1.0",
+  "title": "odin-followup-neko-input",
+  "description": "Verify streaming terminal input decoding in Neko.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "13e2937f8a37fda5fceb1bfde1d5361a",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-neko-input",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-neko-input",
+    "description": "Verify streaming terminal input decoding in Neko.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "947cc3ba27dcf9111ca2eea7950a6eb5a6805079502c2f1aa94710e4b7d0d635"
+  }
+}

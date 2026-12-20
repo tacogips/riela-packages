@@ -1,0 +1,136 @@
+{
+  "workflowId": "odin-followup-nodetto-app",
+  "description": "Migrate the first native macOS diagram editing journey to Odin dev-2026-12. Read docs/odin-migration.md, the relevant design-docs and impl-plans, packages/core, ir, ui-solid and desktop. Implement a runnable native window in odin/cmd/nodetto using vendor/gekko only for rendering and platform input. Show two nodes and their connector. Support pointer selection, node drag with live connector update, cancel on blur, undo/redo and cursor-anchored zoom. No webview or Metal imports. Separate pure editor state and Gekko event/paint adapter. Leave stroke picking to the concurrent Gekko task. Add mise run verify:diagram requiring Raven Lean invariants, directed and random Quint traces replayed against production Odin, negative controls, debug and speed tests and native smoke checking real input routing and rendered output. Do not replace legacy tests. Keep changes within odin, tests/odin, mise.toml and evidence. Report toolkit gaps.",
+  "defaults": {
+    "maxLoopIterations": 200,
+    "nodeTimeoutMs": 3600000
+  },
+  "entryStepId": "design",
+  "nodes": [
+    {
+      "id": "design",
+      "nodeFile": "nodes/node-design.json"
+    },
+    {
+      "id": "design-review",
+      "nodeFile": "nodes/node-design-review.json"
+    },
+    {
+      "id": "implement",
+      "nodeFile": "nodes/node-implement.json"
+    },
+    {
+      "id": "test",
+      "nodeFile": "nodes/node-test.json"
+    },
+    {
+      "id": "verify",
+      "nodeFile": "nodes/node-verify.json"
+    },
+    {
+      "id": "review",
+      "nodeFile": "nodes/node-review.json"
+    },
+    {
+      "id": "accepted",
+      "nodeFile": "nodes/node-accepted.json"
+    },
+    {
+      "id": "design-revision",
+      "nodeFile": "nodes/node-design-revision.json"
+    }
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "nodeId": "design",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    },
+    {
+      "id": "design-review",
+      "nodeId": "design-review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "implement",
+          "label": "approved"
+        },
+        {
+          "toStepId": "design-revision",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "nodeId": "implement",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "test"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "nodeId": "test",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "verify"
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "nodeId": "verify",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "review",
+          "label": "passed"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(passed)"
+        }
+      ],
+      "timeoutMs": 43200000
+    },
+    {
+      "id": "review",
+      "nodeId": "review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "accepted",
+          "label": "approved"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "accepted",
+      "nodeId": "accepted",
+      "role": "worker"
+    },
+    {
+      "id": "design-revision",
+      "nodeId": "design-revision",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    }
+  ]
+}

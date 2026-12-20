@@ -1,0 +1,136 @@
+{
+  "workflowId": "odin-followup-noko-parity",
+  "description": "Audit and fix the entire noko Odin migration against Rust 3c7ee3803cbf1a57c79f0bdfd16bedb5c5fa20e7. Read the original handlers, designs and implementation plans. Map each original user action to the new code, alternative equivalent interaction, missing behavior and executable evidence. Read the complete reference inventory in tests/native_parity/inventory.txt or the latest verify log. The inventory is a minimum. Expand each module into its real user journeys. Prioritize missing functionality over compatibility, test live success, cancellation, error, restart, persistence and interactions across features. Use Raven Lean and Quint plus real application tests. Write tests/native_parity/run.py taking a fresh output directory and all required case IDs as argv. Return nonzero for any failure. Write <case>.json with case, backend, passed boolean, actions as a nonempty array of strings, independently derived expected and observed results. For IDs starting with Cli, Command, Tui, GraphQl, WebApi, Library or service the backend equals that prefix. Run the actual command, pseudo-terminal, public API or loopback server in isolation. Capture <case>.log and the test driver exitCode integer. Other IDs require backend AppKit and actual <case>.before.png and <case>.after.png from native actions in the host app or toolkit example. No production accounts, external requests or personal data. Preserve the gate and inventory. Review actual traces and native captures. Reject self-reporting, placeholders and skipped cases. Fix omissions in batches until the gate and full tests pass. No commits by workers.",
+  "defaults": {
+    "maxLoopIterations": 200,
+    "nodeTimeoutMs": 3600000
+  },
+  "entryStepId": "design",
+  "nodes": [
+    {
+      "id": "design",
+      "nodeFile": "nodes/node-design.json"
+    },
+    {
+      "id": "design-review",
+      "nodeFile": "nodes/node-design-review.json"
+    },
+    {
+      "id": "implement",
+      "nodeFile": "nodes/node-implement.json"
+    },
+    {
+      "id": "test",
+      "nodeFile": "nodes/node-test.json"
+    },
+    {
+      "id": "verify",
+      "nodeFile": "nodes/node-verify.json"
+    },
+    {
+      "id": "review",
+      "nodeFile": "nodes/node-review.json"
+    },
+    {
+      "id": "accepted",
+      "nodeFile": "nodes/node-accepted.json"
+    },
+    {
+      "id": "design-revision",
+      "nodeFile": "nodes/node-design-revision.json"
+    }
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "nodeId": "design",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    },
+    {
+      "id": "design-review",
+      "nodeId": "design-review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "implement",
+          "label": "approved"
+        },
+        {
+          "toStepId": "design-revision",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "nodeId": "implement",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "test"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "nodeId": "test",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "verify"
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "nodeId": "verify",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "review",
+          "label": "passed"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(passed)"
+        }
+      ],
+      "timeoutMs": 43200000
+    },
+    {
+      "id": "review",
+      "nodeId": "review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "accepted",
+          "label": "approved"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "accepted",
+      "nodeId": "accepted",
+      "role": "worker"
+    },
+    {
+      "id": "design-revision",
+      "nodeId": "design-revision",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    }
+  ]
+}

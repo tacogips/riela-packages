@@ -1,0 +1,36 @@
+{
+  "name": "workspace-host",
+  "version": "0.1.0",
+  "title": "workspace-host",
+  "description": "Compose and verify the Emaki native multipane workspace.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "7bfb81ac1e2e59b5b1b91c8678454594",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/workspace-host",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "workspace-host",
+    "description": "Compose and verify the Emaki native multipane workspace.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "7c1342cec1ad2d81f2206300d0ae467a100eee70f14872bcfa6fd843d1cc76bc"
+  }
+}

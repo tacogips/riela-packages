@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-bukko-parity",
+  "version": "0.1.0",
+  "title": "odin-followup-bukko-parity",
+  "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "9114823222100e992d0d72957db53283",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-bukko-parity",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-bukko-parity",
+    "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "2de7296750d4db5285f95bed69d2e1a808016043546c2e22747802e6e48870a8"
+  }
+}

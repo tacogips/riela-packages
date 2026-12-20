@@ -1,0 +1,136 @@
+{
+  "workflowId": "odin-followup-gekko-picking",
+  "description": "Implement reusable allocation-free nearest point and stroke picking on an open polyline in paths for a diagram editor. Reuse paths.Point. Specify segment index, parameter, squared distance, tolerance in logical screen points and stable ties. Handle empty, degenerate, invalid and extreme coordinates without false hits. Keep app selection, document types and Metal private to their owners. Inspect existing helpers first. Expose a small documented Odin API and a runnable consumer test with transformed connectors at multiple zooms. Prove the projection clamp and tie rule with Raven Lean and compare the real Odin code to an independent oracle. Add mise run verify:picking running the proof and focused tests in debug and speed modes. No renderer changes.",
+  "defaults": {
+    "maxLoopIterations": 200,
+    "nodeTimeoutMs": 3600000
+  },
+  "entryStepId": "design",
+  "nodes": [
+    {
+      "id": "design",
+      "nodeFile": "nodes/node-design.json"
+    },
+    {
+      "id": "design-review",
+      "nodeFile": "nodes/node-design-review.json"
+    },
+    {
+      "id": "implement",
+      "nodeFile": "nodes/node-implement.json"
+    },
+    {
+      "id": "test",
+      "nodeFile": "nodes/node-test.json"
+    },
+    {
+      "id": "verify",
+      "nodeFile": "nodes/node-verify.json"
+    },
+    {
+      "id": "review",
+      "nodeFile": "nodes/node-review.json"
+    },
+    {
+      "id": "accepted",
+      "nodeFile": "nodes/node-accepted.json"
+    },
+    {
+      "id": "design-revision",
+      "nodeFile": "nodes/node-design-revision.json"
+    }
+  ],
+  "steps": [
+    {
+      "id": "design",
+      "nodeId": "design",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    },
+    {
+      "id": "design-review",
+      "nodeId": "design-review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "implement",
+          "label": "approved"
+        },
+        {
+          "toStepId": "design-revision",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "nodeId": "implement",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "test"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "nodeId": "test",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "verify"
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "nodeId": "verify",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "review",
+          "label": "passed"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(passed)"
+        }
+      ],
+      "timeoutMs": 43200000
+    },
+    {
+      "id": "review",
+      "nodeId": "review",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "accepted",
+          "label": "approved"
+        },
+        {
+          "toStepId": "implement",
+          "label": "!(approved)"
+        }
+      ]
+    },
+    {
+      "id": "accepted",
+      "nodeId": "accepted",
+      "role": "worker"
+    },
+    {
+      "id": "design-revision",
+      "nodeId": "design-revision",
+      "role": "worker",
+      "transitions": [
+        {
+          "toStepId": "design-review"
+        }
+      ]
+    }
+  ]
+}

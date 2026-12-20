@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-gauge-projection",
+  "version": "0.1.0",
+  "title": "odin-followup-gauge-projection",
+  "description": "Preserve model identity in AI Usage Gauge projections.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "69dfd072943daf849b9a0b2dca9d9c00",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-gauge-projection",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-gauge-projection",
+    "description": "Preserve model identity in AI Usage Gauge projections.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "cab52b1e39c8b7df66515038f52363857a680b2b7e5c6cc0de719feec474ce88"
+  }
+}

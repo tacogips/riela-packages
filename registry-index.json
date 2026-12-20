@@ -2709,7 +2709,7 @@
     {
       "name": "fable-and-improve-opus",
       "directory": "packages/fable-and-improve-opus",
-      "version": "0.5.11",
+      "version": "0.5.12",
       "kind": "workflow",
       "title": "fable-and-improve-opus",
       "description": "Fable-authored design and planning with Opus 5.5 planning, test-integrity and adversarial reviews, dependency-aware shared-branch implementation, Fable integration and goal gates, and serialized Git finalization.",
@@ -2747,11 +2747,11 @@
       "skillDirectory": "skills",
       "checksum": {
         "algorithm": "md5",
-        "value": "b21d4cba261aef31660ef40167fcb09a"
+        "value": "8aa79e859bc13233686548249b493c27"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "3a60e02b701bb91e97a80cd86466f9495e570e5293f1e98351550e2e48a22bb9"
+        "digest": "1a8528b0b1768c49278185b8f7dee208c9597afc50e3601df79bf052c7747a14"
       }
     },
     {
@@ -3116,6 +3116,608 @@
       "integrity": {
         "digestAlgorithm": "sha256",
         "digest": "fefaf006ecbe3d0b16597108ee0c0fcb4581f7b5eda0214d06bd0486e45e4691"
+      }
+    },
+    {
+      "name": "noko-agentusage",
+      "directory": "packages/noko-agentusage",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "noko-agentusage",
+      "description": "Migrate Noko agent usage reporting and verify provider behavior.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/noko-agentusage",
+        "title": "noko-agentusage",
+        "description": "Migrate Noko agent usage reporting and verify provider behavior.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "35fdce3bc31590aaf3bdd6feb46f2a15"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "aa566300c655af01a33f42610a7396d154e80c72edb2a07f019a2aac179d68af"
+      }
+    },
+    {
+      "name": "odin-followup-bukko-book-chat",
+      "directory": "packages/odin-followup-bukko-book-chat",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-bukko-book-chat",
+      "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-bukko-book-chat",
+        "title": "odin-followup-bukko-book-chat",
+        "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "396cc315f9785257f3f1855aef376833"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "fe32e3a093906381e85c71351070e8bf9a2b5c2bae036e1c86b73993ff3db580"
+      }
+    },
+    {
+      "name": "odin-followup-bukko-graph-camera",
+      "directory": "packages/odin-followup-bukko-graph-camera",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-bukko-graph-camera",
+      "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-bukko-graph-camera",
+        "title": "odin-followup-bukko-graph-camera",
+        "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "58daef5af49ab646a9cfdb215b4512d3"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "8620279a209e2e1f192ce25a15950a88f20542903af6754296a43fd63626ba0b"
+      }
+    },
+    {
+      "name": "odin-followup-bukko-parity",
+      "directory": "packages/odin-followup-bukko-parity",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-bukko-parity",
+      "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-bukko-parity",
+        "title": "odin-followup-bukko-parity",
+        "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "9114823222100e992d0d72957db53283"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "2de7296750d4db5285f95bed69d2e1a808016043546c2e22747802e6e48870a8"
+      }
+    },
+    {
+      "name": "odin-followup-emaki-parity",
+      "directory": "packages/odin-followup-emaki-parity",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-emaki-parity",
+      "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-emaki-parity",
+        "title": "odin-followup-emaki-parity",
+        "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "1b368d8c42dc1f68876317b04a27a272"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "99b51420aff49b37e710a84bbb1663f82f1e009d4ef3cc2780530145eb9497a7"
+      }
+    },
+    {
+      "name": "odin-followup-gauge-bundle",
+      "directory": "packages/odin-followup-gauge-bundle",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-gauge-bundle",
+      "description": "Build and verify the AI Usage Gauge macOS app bundle.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-gauge-bundle",
+        "title": "odin-followup-gauge-bundle",
+        "description": "Build and verify the AI Usage Gauge macOS app bundle.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "248d0805d3f1427236b314f7d0333b25"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "e02b864e58255a061a7c67af20bff30f44b1a36841c0d1391c227d68740ef344"
+      }
+    },
+    {
+      "name": "odin-followup-gauge-parity",
+      "directory": "packages/odin-followup-gauge-parity",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-gauge-parity",
+      "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-gauge-parity",
+        "title": "odin-followup-gauge-parity",
+        "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "e782d95571cc297d4112d0b2613cc659"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "8c038a575919d1ca72197a39f78cbeed9f624456ad930aa174e4b8536f9c845e"
+      }
+    },
+    {
+      "name": "odin-followup-gauge-projection",
+      "directory": "packages/odin-followup-gauge-projection",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-gauge-projection",
+      "description": "Preserve model identity in AI Usage Gauge projections.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-gauge-projection",
+        "title": "odin-followup-gauge-projection",
+        "description": "Preserve model identity in AI Usage Gauge projections.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "69dfd072943daf849b9a0b2dca9d9c00"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "cab52b1e39c8b7df66515038f52363857a680b2b7e5c6cc0de719feec474ce88"
+      }
+    },
+    {
+      "name": "odin-followup-gekko-picking",
+      "directory": "packages/odin-followup-gekko-picking",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-gekko-picking",
+      "description": "Implement and verify Gekko point and stroke picking.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-gekko-picking",
+        "title": "odin-followup-gekko-picking",
+        "description": "Implement and verify Gekko point and stroke picking.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "02d7552c0e0952d30f2e0871054a5d0f"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "38aa8ceb1a15ad75a431dce7e094f47f5b55e29ce821a0e7f202c1bdaee08743"
+      }
+    },
+    {
+      "name": "odin-followup-neko-input",
+      "directory": "packages/odin-followup-neko-input",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-neko-input",
+      "description": "Verify streaming terminal input decoding in Neko.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-neko-input",
+        "title": "odin-followup-neko-input",
+        "description": "Verify streaming terminal input decoding in Neko.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "13e2937f8a37fda5fceb1bfde1d5361a"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "947cc3ba27dcf9111ca2eea7950a6eb5a6805079502c2f1aa94710e4b7d0d635"
+      }
+    },
+    {
+      "name": "odin-followup-nodetto-app",
+      "directory": "packages/odin-followup-nodetto-app",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-nodetto-app",
+      "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-nodetto-app",
+        "title": "odin-followup-nodetto-app",
+        "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "51fc4340caee450df4409dac90a098c1"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "50ce0dee84b013b177f2f76fae7396b735e41370561274bea3d03465e380a04a"
+      }
+    },
+    {
+      "name": "odin-followup-noko-parity",
+      "directory": "packages/odin-followup-noko-parity",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-noko-parity",
+      "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-noko-parity",
+        "title": "odin-followup-noko-parity",
+        "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "d31c6235a191de4b66e188d78d5d8d39"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "080af1a0fc881e330532cd493e10adb23cd670d6be9f1acd046fd216ca44dddd"
+      }
+    },
+    {
+      "name": "odin-followup-pdf-window",
+      "directory": "packages/odin-followup-pdf-window",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-pdf-window",
+      "description": "Verify native PDF embedding in the Emaki rich editor.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-pdf-window",
+        "title": "odin-followup-pdf-window",
+        "description": "Verify native PDF embedding in the Emaki rich editor.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "49871608241aa2e3b1eed0d135da67ab"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "d8ef1fb091857fd92828fb708f0d6b6957e9a7da7cc5810d3e34302d862a70af"
+      }
+    },
+    {
+      "name": "odin-followup-rich-lasso",
+      "directory": "packages/odin-followup-rich-lasso",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "odin-followup-rich-lasso",
+      "description": "Port editable rich text lasso selection to Emaki.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/odin-followup-rich-lasso",
+        "title": "odin-followup-rich-lasso",
+        "description": "Port editable rich text lasso selection to Emaki.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "6c975165e8e60a3380d3b9178463c2ba"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "d59b14b7199438d4a8d07b679b9d89467418268b8164484867445d54fd402c50"
       }
     },
     {
@@ -3497,6 +4099,49 @@
       "integrity": {
         "digestAlgorithm": "sha256",
         "digest": "6c437063709916420f1bfd66fc34e87f214f473d7ace2f632d4f2180b3bb9f41"
+      }
+    },
+    {
+      "name": "workspace-host",
+      "directory": "packages/workspace-host",
+      "version": "0.1.0",
+      "kind": "workflow",
+      "title": "workspace-host",
+      "description": "Compose and verify the Emaki native multipane workspace.",
+      "tags": [
+        "migration",
+        "odin",
+        "workflow"
+      ],
+      "registry": "default",
+      "repository": "https://github.com/tacogips/riela-packages",
+      "workflow": {
+        "directory": "workflows/workspace-host",
+        "title": "workspace-host",
+        "description": "Compose and verify the Emaki native multipane workspace.",
+        "tags": [
+          "workflow",
+          "odin",
+          "migration"
+        ],
+        "backends": [
+          "codex-agent"
+        ]
+      },
+      "backends": [
+        "codex-agent"
+      ],
+      "dependencies": [],
+      "requiredEnvironment": [],
+      "addons": [],
+      "skills": [],
+      "checksum": {
+        "algorithm": "md5",
+        "value": "7bfb81ac1e2e59b5b1b91c8678454594"
+      },
+      "integrity": {
+        "digestAlgorithm": "sha256",
+        "digest": "7c1342cec1ad2d81f2206300d0ae467a100eee70f14872bcfa6fd843d1cc76bc"
       }
     }
   ]

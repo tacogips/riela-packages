@@ -1,0 +1,17 @@
+{
+  "id": "verify",
+  "nodeType": "command",
+  "command": {
+    "executable": "/usr/bin/env",
+    "arguments": [
+      "python3",
+      "-B",
+      "-c",
+      "import hashlib,json,os,subprocess,sys,tempfile\nfrom pathlib import Path\nbase=Path(sys.argv[1])\nbase.mkdir(parents=True,exist_ok=True)\nscratch=Path(os.environ.get('TMPDIR',str(base)))\narchive=Path(os.environ.get('RIELA_VERIFICATION_DIR',scratch/'verification'))\narchive.mkdir(parents=True,exist_ok=True)\nattempt=Path(tempfile.mkdtemp(prefix='attempt.',dir=archive))\nlog=attempt/'verify.log'\nwith log.open('w') as f:\n    cmd=sys.argv[2:]\n    if cmd[:2]==['swift','test']:\n        cmd.extend(['--scratch-path',str(scratch/'swift-build')])\n    try:\n        code=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT).returncode\n    except OSError as error:\n        print(error,file=f)\n        code=127\nmissing=[]\nif code==0 and cmd[:2]==['swift','test'] and base.name=='odin-followup-riela':\n    lines=log.read_text().splitlines()\n    for name,cases in [('gatewayAdapterPreservesCLIExecutionControls',0),\n                       ('gatewayAdapterForwardsCodexModelAndEffort',15),\n                       ('gatewayAdapterSurfacesCodexFailureAfterForwarding',3)]:\n        prefix='Test '+name+'('\n        suffix=(' with '+str(cases)+' test cases' if cases else '')+' passed after '\n        if not any(prefix in line and ')'+suffix in line for line in lines):\n            missing.append(name)\n    if missing:\n        with log.open('a') as f:\n            print('Missing successful Swift tests:', *missing, file=f)\ndigest=hashlib.sha256()\nwith log.open('rb') as source,tempfile.NamedTemporaryFile(dir=scratch,delete=False) as copy:\n    for block in iter(lambda:source.read(1048576),b''):\n        digest.update(block)\n        copy.write(block)\nresult=json.dumps(dict(passed=code==0 and not missing,exitCode=code,log=str(log),\n                       missing=missing,sha256=digest.hexdigest(),command=cmd))\n(attempt/'result.json').write_text(result)\nos.replace(copy.name,scratch/'verify.log')\nprint(result)\n",
+      "docs/odin-followup-bukko-graph-camera",
+      "sh",
+      "-ec",
+      "for task in verify:graph-camera test:canvas-window verify:canvas-drag smoke:canvas-window; do mise run --jobs 1 \"$task\"; done"
+    ]
+  }
+}

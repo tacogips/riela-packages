@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-gauge-bundle",
+  "version": "0.1.0",
+  "title": "odin-followup-gauge-bundle",
+  "description": "Build and verify the AI Usage Gauge macOS app bundle.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "248d0805d3f1427236b314f7d0333b25",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-gauge-bundle",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-gauge-bundle",
+    "description": "Build and verify the AI Usage Gauge macOS app bundle.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "e02b864e58255a061a7c67af20bff30f44b1a36841c0d1391c227d68740ef344"
+  }
+}

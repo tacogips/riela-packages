@@ -1,0 +1,36 @@
+{
+  "name": "odin-followup-bukko-book-chat",
+  "version": "0.1.0",
+  "title": "odin-followup-bukko-book-chat",
+  "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
+  "tags": [
+    "workflow",
+    "odin",
+    "migration"
+  ],
+  "backends": [
+    "codex-agent"
+  ],
+  "registry": "default",
+  "checksum": "396cc315f9785257f3f1855aef376833",
+  "checksumAlgorithm": "md5",
+  "workflowDirectory": "workflows/odin-followup-bukko-book-chat",
+  "dependencies": [],
+  "repository": "https://github.com/tacogips/riela-packages",
+  "workflow": {
+    "title": "odin-followup-bukko-book-chat",
+    "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
+    "tags": [
+      "workflow",
+      "odin",
+      "migration"
+    ],
+    "backends": [
+      "codex-agent"
+    ]
+  },
+  "integrity": {
+    "digestAlgorithm": "sha256",
+    "digest": "fe32e3a093906381e85c71351070e8bf9a2b5c2bae036e1c86b73993ff3db580"
+  }
+}
