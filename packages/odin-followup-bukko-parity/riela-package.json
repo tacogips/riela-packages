@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-bukko-parity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "odin-followup-bukko-parity",
   "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "9114823222100e992d0d72957db53283",
+  "checksum": "b27fdc918939a36928ce885136afcce3",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-bukko-parity",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "2de7296750d4db5285f95bed69d2e1a808016043546c2e22747802e6e48870a8"
+    "digest": "4557c9ce4bdff1755dd8b5270b8da271ff5ce64d4c826611f30d94cc9bc0e005"
   }
 }

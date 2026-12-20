@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-bukko-graph-camera",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "odin-followup-bukko-graph-camera",
   "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
   "tags": [
@@ -12,7 +12,7 @@
     "codex-agent"
   ],
   "registry": "default",
-  "checksum": "58daef5af49ab646a9cfdb215b4512d3",
+  "checksum": "a1c0d6de4854b4fbad1b6dc5133b3d80",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-bukko-graph-camera",
   "dependencies": [],
@@ -31,6 +31,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "8620279a209e2e1f192ce25a15950a88f20542903af6754296a43fd63626ba0b"
+    "digest": "8fc96dd6ff3f3ecbe3bae8059fbc6c70c8914c0d1d321ab5e18fd86dd8e311a8"
   }
 }
