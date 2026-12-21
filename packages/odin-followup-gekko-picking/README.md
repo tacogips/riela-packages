@@ -15,7 +15,13 @@ riela workflow validate odin-followup-gekko-picking
 riela workflow run odin-followup-gekko-picking
 ```
 
-Read the workflow prompts and command nodes before running. Design revisions
-use Sol. Terra implements and tests. A failed verification or review routes
+Read the workflow prompts and command nodes before running.
+The initial design uses gpt-6.3-astra through codex-agent. Design review
+and final review use gemini-4-neon through antigravity-agent and report
+only concrete P0/P1 blockers. Design revisions, implementation and tests
+use claude-sonnet-5-5 through claude-code-agent. All agents use medium
+effort. Jobs run verification as
+foreground subprocesses and never open Terminal or Ghostty windows or
+generate .command launchers. A failed verification or review routes
 back to implementation. Check the verified route and explicit review verdict
 before merging any changes.

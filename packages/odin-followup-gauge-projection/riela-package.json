@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-gauge-projection",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "title": "odin-followup-gauge-projection",
   "description": "Preserve model identity in AI Usage Gauge projections.",
   "tags": [
@@ -9,10 +9,12 @@
     "migration"
   ],
   "backends": [
-    "codex-agent"
+    "codex-agent",
+    "claude-code-agent",
+    "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "fd0fa56bc2889c0d8442a72e41264ae2",
+  "checksum": "d7fabf2876f1fb3ff761b03d7581ed56",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-gauge-projection",
   "dependencies": [],
@@ -26,11 +28,13 @@
       "migration"
     ],
     "backends": [
-      "codex-agent"
+      "codex-agent",
+      "claude-code-agent",
+      "antigravity-agent"
     ]
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "f7fb8b314e68434850f68ac0904e7fa58b496cfb6a81653432fd9c764850e624"
+    "digest": "45a0c49188e9c9059f5e851f357f8988be50c9a336ca3f3e6f5869b5c53a5257"
   }
 }

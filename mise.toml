@@ -28,6 +28,12 @@ run = '''
 bun .agents/skills/riela-package-release/scripts/update-package-digests.ts --all --dry-run
 '''
 
+[tasks."workflow:check-odin-followup-routes"]
+description = "Check odin-followup package role routing, provider metadata and prompt safety text."
+run = '''
+python3 -IB tests/check-odin-followup-routes.py
+'''
+
 [tasks."package:check-addon-digests"]
 description = "Check every add-on contentDigest and dependency lock against add-on sources."
 run = '''
@@ -168,6 +174,7 @@ mise run package:check-index
 mise run package:check-container-images
 mise run workflow:check-compact
 mise run workflow:check-codex-dispatch
+mise run workflow:check-odin-followup-routes
 mise run package:check-compat-harness
 mise run package:check-assets
 mise run workflow:check-scenarios

@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-noko-parity",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "title": "odin-followup-noko-parity",
   "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
   "tags": [
@@ -9,10 +9,12 @@
     "migration"
   ],
   "backends": [
-    "codex-agent"
+    "codex-agent",
+    "claude-code-agent",
+    "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "e59c89b3e26e6ea72092cea93205582a",
+  "checksum": "96da7abbd3fb6f59683b52d956938cce",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-noko-parity",
   "dependencies": [],
@@ -26,11 +28,13 @@
       "migration"
     ],
     "backends": [
-      "codex-agent"
+      "codex-agent",
+      "claude-code-agent",
+      "antigravity-agent"
     ]
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "30e1f1d47bcc714b838acdb0de05bcddd43e5b161c7bc13bc433452a22fda7d7"
+    "digest": "9c43d7e5d56d358b2f1bb28938aef4d97e59423174436c98ae5ba351a9adf7cf"
   }
 }

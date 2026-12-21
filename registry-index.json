@@ -3164,7 +3164,7 @@
     {
       "name": "odin-followup-bukko-book-chat",
       "directory": "packages/odin-followup-bukko-book-chat",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-bukko-book-chat",
       "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
@@ -3185,10 +3185,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3197,17 +3201,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "cfc9155adac0992e29289a28dfd6d93e"
+        "value": "a20588c63f3c3798e9c32880347dd113"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "412cd45b59488688df1537fdcc2bd1be01afcdedf5d155c38eaccc8ef38a8bb8"
+        "digest": "2fe426a1519073b2e393680166f7d482c8039895cdb6a9b5d1b7e94eed8f5008"
       }
     },
     {
       "name": "odin-followup-bukko-graph-camera",
       "directory": "packages/odin-followup-bukko-graph-camera",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-bukko-graph-camera",
       "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
@@ -3228,10 +3232,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3240,17 +3248,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "57644e783fda6d99d3ae5335ca5d7bca"
+        "value": "61fcd255a08a8cfb36abbee468b08b1f"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "dc3930d82db3e97b905dc272665e51c1790fd6d857b45c7b4a936c7ed9ade71c"
+        "digest": "56de5c0366a6b7209049322b15a0dd6913a646cf1a42330c273ff737081ef776"
       }
     },
     {
       "name": "odin-followup-bukko-parity",
       "directory": "packages/odin-followup-bukko-parity",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-bukko-parity",
       "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3271,10 +3279,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3283,17 +3295,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "98c6d5f8ab4718fe8e66047e7532565f"
+        "value": "02920063baaedd30e36ffff46f617dd8"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "32b2e420d942d60b30d31bcbc132f887a71984dc4831aef0eba498dca007b603"
+        "digest": "b2759db735bcbe1ca1ef6b39eef23a47386f1c29b45101da230dede9919492c2"
       }
     },
     {
       "name": "odin-followup-emaki-parity",
       "directory": "packages/odin-followup-emaki-parity",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-emaki-parity",
       "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3314,10 +3326,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3326,17 +3342,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "9c62ce569a1fcad794b1d79e7d19818f"
+        "value": "6858181178f2c0bb5971d9f09ee3fa8e"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "5f1cd5906ca41684fceaad804dd25517ead7bd7e14332d3e69329126d45b20d4"
+        "digest": "45be8b26e2a9167e42a77ae82c52be2bac1b1ba83a08c7c0eddd1e872d176385"
       }
     },
     {
       "name": "odin-followup-gauge-bundle",
       "directory": "packages/odin-followup-gauge-bundle",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-gauge-bundle",
       "description": "Build and verify the AI Usage Gauge macOS app bundle.",
@@ -3357,10 +3373,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3369,17 +3389,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "ec71e6200554c1f207bb3a618b0d131d"
+        "value": "0af5734f9a06824b8a04f4defcd458ea"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "25ba4bc6d79c82f16acc68c2e02af35378c275a681e0b81cc7262a6a354f44a1"
+        "digest": "8734e5c356989f7a1d1be17c08c5119c498c24c2c526e32f1bce936e4daae699"
       }
     },
     {
       "name": "odin-followup-gauge-parity",
       "directory": "packages/odin-followup-gauge-parity",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-gauge-parity",
       "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3400,10 +3420,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3412,17 +3436,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "80d4ac97b43c5d9137070690c9dcb9c0"
+        "value": "80521ed6a92f6e1e69f7ad5dd00a623f"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "330c5e42abe607082ea79415ab3a3a5872db0dda0c0a2f3a7afa4ca1a12e7fbb"
+        "digest": "d60569fba844e6e3b9ab6a115419e5716cdd1bb3a58728e2872c37275541763a"
       }
     },
     {
       "name": "odin-followup-gauge-projection",
       "directory": "packages/odin-followup-gauge-projection",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-gauge-projection",
       "description": "Preserve model identity in AI Usage Gauge projections.",
@@ -3443,10 +3467,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3455,17 +3483,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "fd0fa56bc2889c0d8442a72e41264ae2"
+        "value": "d7fabf2876f1fb3ff761b03d7581ed56"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "f7fb8b314e68434850f68ac0904e7fa58b496cfb6a81653432fd9c764850e624"
+        "digest": "45a0c49188e9c9059f5e851f357f8988be50c9a336ca3f3e6f5869b5c53a5257"
       }
     },
     {
       "name": "odin-followup-gekko-picking",
       "directory": "packages/odin-followup-gekko-picking",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-gekko-picking",
       "description": "Implement and verify Gekko point and stroke picking.",
@@ -3486,10 +3514,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3498,17 +3530,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "61567b80b6e8b9a2148cdc43ad069832"
+        "value": "99c79ae57d5e92d7fb24280825b734d4"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "0496c0273357aa85b3cf7ead88cd5eda3b42d5da77303eabfe0fe04f64b06ac9"
+        "digest": "2af2ba14977a45f2d812c5f61148883f865d093e360ac926a45e711cd4a2c0dc"
       }
     },
     {
       "name": "odin-followup-neko-input",
       "directory": "packages/odin-followup-neko-input",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-neko-input",
       "description": "Verify streaming terminal input decoding in Neko.",
@@ -3529,10 +3561,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3541,17 +3577,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "3bf808d38ee1df9b4db80f08ea2f6f51"
+        "value": "0de45ecd1c8123b338e9f41bb562b4fe"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "47a3dd3e503d84257d934f90f700894d7ef5d17712c0db3e2840ebca047c4370"
+        "digest": "23a282a4b71246415142db29dfce44e1a64422917959d09507a42c4e73e59292"
       }
     },
     {
       "name": "odin-followup-nodetto-app",
       "directory": "packages/odin-followup-nodetto-app",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-nodetto-app",
       "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
@@ -3572,10 +3608,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3584,17 +3624,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "fd1065642b22334d6cbc1a8fd6b9908f"
+        "value": "14c2d0f3768fb0952d9039a8e932a93f"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "0eaed653592df8d68a9120e73d360b321befad8f13a29871e16873b549cbb84a"
+        "digest": "42569050d717fc1d5dfa372d40562d2c4501c6043eb27595eecab34bb244d4fb"
       }
     },
     {
       "name": "odin-followup-noko-parity",
       "directory": "packages/odin-followup-noko-parity",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-noko-parity",
       "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3615,10 +3655,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3627,17 +3671,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "e59c89b3e26e6ea72092cea93205582a"
+        "value": "96da7abbd3fb6f59683b52d956938cce"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "30e1f1d47bcc714b838acdb0de05bcddd43e5b161c7bc13bc433452a22fda7d7"
+        "digest": "9c43d7e5d56d358b2f1bb28938aef4d97e59423174436c98ae5ba351a9adf7cf"
       }
     },
     {
       "name": "odin-followup-pdf-window",
       "directory": "packages/odin-followup-pdf-window",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-pdf-window",
       "description": "Verify native PDF embedding in the Emaki rich editor.",
@@ -3658,10 +3702,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3670,17 +3718,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "b8a67001265f2a69b8b09866ec09448e"
+        "value": "07ab12694e183d0143d28f83b0f20e49"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "4e5447fa9ff06a077f3b53ff463c0b67ec812975fd7acac9fd528ccd689f3cc1"
+        "digest": "f39219e33884e9b294775d3386c20a4b76ea2d1dc4de43e1ac82103e840f8b81"
       }
     },
     {
       "name": "odin-followup-rich-lasso",
       "directory": "packages/odin-followup-rich-lasso",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "kind": "workflow",
       "title": "odin-followup-rich-lasso",
       "description": "Port editable rich text lasso selection to Emaki.",
@@ -3701,10 +3749,14 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "claude-code-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
+        "claude-code-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3713,11 +3765,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "e497ea0a2acbf0acce82be40026da7db"
+        "value": "ef06cc6098777d78a4792c30ea11b8d4"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "f8fc47062f5a783362307dd475a713de6c11c0cbe432d9d956cceff699ce88c9"
+        "digest": "441fc7e8382ccdbd7f1343006338b5b91b0dc7b0fe69ddc78ddc5242f2f392fc"
       }
     },
     {

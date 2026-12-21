@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-gekko-picking",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "title": "odin-followup-gekko-picking",
   "description": "Implement and verify Gekko point and stroke picking.",
   "tags": [
@@ -9,10 +9,12 @@
     "migration"
   ],
   "backends": [
-    "codex-agent"
+    "codex-agent",
+    "claude-code-agent",
+    "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "61567b80b6e8b9a2148cdc43ad069832",
+  "checksum": "99c79ae57d5e92d7fb24280825b734d4",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-gekko-picking",
   "dependencies": [],
@@ -26,11 +28,13 @@
       "migration"
     ],
     "backends": [
-      "codex-agent"
+      "codex-agent",
+      "claude-code-agent",
+      "antigravity-agent"
     ]
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "0496c0273357aa85b3cf7ead88cd5eda3b42d5da77303eabfe0fe04f64b06ac9"
+    "digest": "2af2ba14977a45f2d812c5f61148883f865d093e360ac926a45e711cd4a2c0dc"
   }
 }
