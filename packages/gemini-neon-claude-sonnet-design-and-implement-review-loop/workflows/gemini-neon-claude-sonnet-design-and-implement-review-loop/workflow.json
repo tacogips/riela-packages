@@ -1,18 +1,18 @@
 {
   "workflowId": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-  "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+  "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
   "extends": {
     "workflowId": "gemini-neon-terra-design-and-implement-review-loop",
     "stringReplacements": {
       "gemini-neon-terra-design-and-implement-review-loop": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-      "GPT-6.1 Terra": "Claude Sonnet 5.5",
+      "GPT-6.1 Terra": "Claude Sonnet 5.6",
       "Terra": "Sonnet",
-      "gpt-6.1-terra": "claude-sonnet-5-5"
+      "gpt-6.1-terra": "claude-sonnet-5-6"
     },
     "nodePatch": {
       "step6-implement": {
         "executionBackend": "claude-code-agent",
-        "model": "claude-sonnet-5-5"
+        "model": "claude-sonnet-5-6"
       }
     }
   }

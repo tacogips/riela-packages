@@ -1,8 +1,8 @@
 {
   "name": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-  "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+  "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
   "tags": [
     "workflow"
   ],
@@ -12,7 +12,7 @@
   "repository": "https://github.com/tacogips/riela-packages",
   "workflow": {
     "title": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-    "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+    "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
     "tags": [
       "workflow"
     ],
@@ -29,9 +29,9 @@
     "command",
     "antigravity-agent"
   ],
-  "checksum": "f09e5dce2ab1910cc6cb0e784ee1b77e",
+  "checksum": "c8e321907ebac46f773c01b6f3edd4e9",
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "db9e0c9c32b94a0b3476bd8434103c562f186870c0d0cf891ceb40232a4c6c1f"
+    "digest": "ad24a9dd1f6a213183c3535e29cb7373609b1987f800bd09b10b8fe2f7384af2"
   }
 }

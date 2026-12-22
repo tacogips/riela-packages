@@ -13,9 +13,9 @@ ROUTES = {
     'design': ('gpt-6.3-astra', 'codex-agent'),
     'design-review': ('gemini-4-neon', 'antigravity-agent'),
     'review': ('gemini-4-neon', 'antigravity-agent'),
-    'design-revision': ('claude-sonnet-5-5', 'claude-code-agent'),
-    'implement': ('claude-sonnet-5-5', 'claude-code-agent'),
-    'test': ('claude-sonnet-5-5', 'claude-code-agent'),
+    'design-revision': ('claude-sonnet-5-6', 'claude-code-agent'),
+    'implement': ('claude-sonnet-5-6', 'claude-code-agent'),
+    'test': ('claude-sonnet-5-6', 'claude-code-agent'),
 }
 BACKENDS = {'codex-agent', 'claude-code-agent', 'antigravity-agent'}
 REQUIRED_TEXT = ('Terminal', 'Ghostty', '.command', 'TMPDIR', 'Raven', 'foreground')

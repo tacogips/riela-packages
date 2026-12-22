@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-rich-lasso",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "title": "odin-followup-rich-lasso",
   "description": "Port editable rich text lasso selection to Emaki.",
   "tags": [
@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "ef06cc6098777d78a4792c30ea11b8d4",
+  "checksum": "221d1acffc74db9c427c6db2f38e99e4",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-rich-lasso",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "441fc7e8382ccdbd7f1343006338b5b91b0dc7b0fe69ddc78ddc5242f2f392fc"
+    "digest": "5093ebb37c15b87f957f7f907eb653b7c6e7389ac3b80aecf22c54e472cbd020"
   }
 }

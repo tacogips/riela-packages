@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-emaki-parity",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "title": "odin-followup-emaki-parity",
   "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
   "tags": [
@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "6858181178f2c0bb5971d9f09ee3fa8e",
+  "checksum": "905f857b3554dd1c6f85dd7309dfd002",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-emaki-parity",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "45be8b26e2a9167e42a77ae82c52be2bac1b1ba83a08c7c0eddd1e872d176385"
+    "digest": "c8ff457796ff001c432eb53e388a7a81a7c5825d2b4da4f804d2641969992996"
   }
 }

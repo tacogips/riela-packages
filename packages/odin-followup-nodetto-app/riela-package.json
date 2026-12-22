@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-nodetto-app",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "title": "odin-followup-nodetto-app",
   "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
   "tags": [
@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "14c2d0f3768fb0952d9039a8e932a93f",
+  "checksum": "fc00f17318a6b626f83f12abeebc520d",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-nodetto-app",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "42569050d717fc1d5dfa372d40562d2c4501c6043eb27595eecab34bb244d4fb"
+    "digest": "82263ebda8f4f96cebfdf8cdd2359b114e4bfdd576cfdf9f5a988d0a8359c4ec"
   }
 }

@@ -2809,10 +2809,10 @@
     {
       "name": "fable-claude-sonnet-design-and-implement-review-loop",
       "directory": "packages/fable-claude-sonnet-design-and-implement-review-loop",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "workflow",
       "title": "fable-claude-sonnet-design-and-implement-review-loop",
-      "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+      "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
       "tags": [
         "workflow"
       ],
@@ -2821,7 +2821,7 @@
       "workflow": {
         "directory": "workflows/fable-claude-sonnet-design-and-implement-review-loop",
         "title": "fable-claude-sonnet-design-and-implement-review-loop",
-        "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+        "description": "Claude Fable 5 designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
         "tags": [
           "workflow"
         ],
@@ -2842,20 +2842,20 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "4e107efb428dcd273ccda4715279182f"
+        "value": "6115ca57307f878c05d29aa7373f869c"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "dbfe58af4e99a08c990b66a68a231842e28d6ec41cb9e61a08615399b8d8a8a2"
+        "digest": "c02effc60b53abb764881ed3c0dd88ebe374966229f6e1ce83633f663e8d8f13"
       }
     },
     {
       "name": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
       "directory": "packages/gemini-neon-claude-sonnet-design-and-implement-review-loop",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "workflow",
       "title": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-      "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+      "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
       "tags": [
         "workflow"
       ],
@@ -2864,7 +2864,7 @@
       "workflow": {
         "directory": "workflows/gemini-neon-claude-sonnet-design-and-implement-review-loop",
         "title": "gemini-neon-claude-sonnet-design-and-implement-review-loop",
-        "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.5 implements. Check Quint and Lean 4 during design and after implementation.",
+        "description": "Gemini 4 Neon designs and reviews, GPT-6.2 Sol reviews the design, and Claude Sonnet 5.6 implements. Check Quint and Lean 4 during design and after implementation.",
         "tags": [
           "workflow"
         ],
@@ -2887,11 +2887,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "f09e5dce2ab1910cc6cb0e784ee1b77e"
+        "value": "c8e321907ebac46f773c01b6f3edd4e9"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "db9e0c9c32b94a0b3476bd8434103c562f186870c0d0cf891ceb40232a4c6c1f"
+        "digest": "ad24a9dd1f6a213183c3535e29cb7373609b1987f800bd09b10b8fe2f7384af2"
       }
     },
     {
@@ -3164,7 +3164,7 @@
     {
       "name": "odin-followup-bukko-book-chat",
       "directory": "packages/odin-followup-bukko-book-chat",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-bukko-book-chat",
       "description": "Connect native book chat to the Bukko AI runtime and verify the reader.",
@@ -3201,17 +3201,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "a20588c63f3c3798e9c32880347dd113"
+        "value": "8a5d1e246c168f75ba3f7d5d19e05015"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "2fe426a1519073b2e393680166f7d482c8039895cdb6a9b5d1b7e94eed8f5008"
+        "digest": "6bbea714138dda87362aeee8594358448ba588395b30e6bce9c7dcdb317d843d"
       }
     },
     {
       "name": "odin-followup-bukko-graph-camera",
       "directory": "packages/odin-followup-bukko-graph-camera",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-bukko-graph-camera",
       "description": "Port and verify the Bukko graph camera with native pointer and Metal tests.",
@@ -3248,17 +3248,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "61fcd255a08a8cfb36abbee468b08b1f"
+        "value": "2b23aeded924f93addec4abf8c1f5ceb"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "56de5c0366a6b7209049322b15a0dd6913a646cf1a42330c273ff737081ef776"
+        "digest": "1e3d39da14074fcc1bd1e542635cd04b6f00553adc4c039703ed4d1fe1192b71"
       }
     },
     {
       "name": "odin-followup-bukko-parity",
       "directory": "packages/odin-followup-bukko-parity",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-bukko-parity",
       "description": "Audit Bukko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3295,17 +3295,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "02920063baaedd30e36ffff46f617dd8"
+        "value": "388ec76d8a405dc838d4f5903a0ecc04"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "b2759db735bcbe1ca1ef6b39eef23a47386f1c29b45101da230dede9919492c2"
+        "digest": "0c143df6de821d107c07765efa256700fc689e193483c9632564407b653f0936"
       }
     },
     {
       "name": "odin-followup-emaki-parity",
       "directory": "packages/odin-followup-emaki-parity",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-emaki-parity",
       "description": "Audit Emaki against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3342,17 +3342,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "6858181178f2c0bb5971d9f09ee3fa8e"
+        "value": "905f857b3554dd1c6f85dd7309dfd002"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "45be8b26e2a9167e42a77ae82c52be2bac1b1ba83a08c7c0eddd1e872d176385"
+        "digest": "c8ff457796ff001c432eb53e388a7a81a7c5825d2b4da4f804d2641969992996"
       }
     },
     {
       "name": "odin-followup-gauge-bundle",
       "directory": "packages/odin-followup-gauge-bundle",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-gauge-bundle",
       "description": "Build and verify the AI Usage Gauge macOS app bundle.",
@@ -3389,17 +3389,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "0af5734f9a06824b8a04f4defcd458ea"
+        "value": "eca57deb57fd3f17cfdbdc6e9227fef2"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "8734e5c356989f7a1d1be17c08c5119c498c24c2c526e32f1bce936e4daae699"
+        "digest": "4ef0701361cc37c382666a277c027edbb53582a03c2e564195a52fed60a0b126"
       }
     },
     {
       "name": "odin-followup-gauge-parity",
       "directory": "packages/odin-followup-gauge-parity",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "kind": "workflow",
       "title": "odin-followup-gauge-parity",
       "description": "Audit AI Usage Gauge against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3436,17 +3436,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "80521ed6a92f6e1e69f7ad5dd00a623f"
+        "value": "2760f4379e87a82c83d103139913658c"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "d60569fba844e6e3b9ab6a115419e5716cdd1bb3a58728e2872c37275541763a"
+        "digest": "3fe6de2339bfa40de99fd924ddd496c00cb8c8c9e069ade2396cfbafe0207627"
       }
     },
     {
       "name": "odin-followup-gauge-projection",
       "directory": "packages/odin-followup-gauge-projection",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-gauge-projection",
       "description": "Preserve model identity in AI Usage Gauge projections.",
@@ -3483,17 +3483,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "d7fabf2876f1fb3ff761b03d7581ed56"
+        "value": "4f0011c3c7e25c89ce899b267a63d2b9"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "45a0c49188e9c9059f5e851f357f8988be50c9a336ca3f3e6f5869b5c53a5257"
+        "digest": "34de817b54ab3cc431c410f07d9831c3ab62f37899f32ad6296fd4698ed9ab1a"
       }
     },
     {
       "name": "odin-followup-gekko-picking",
       "directory": "packages/odin-followup-gekko-picking",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-gekko-picking",
       "description": "Implement and verify Gekko point and stroke picking.",
@@ -3530,17 +3530,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "99c79ae57d5e92d7fb24280825b734d4"
+        "value": "9a0fe5728a6999482fa38dee793c31ce"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "2af2ba14977a45f2d812c5f61148883f865d093e360ac926a45e711cd4a2c0dc"
+        "digest": "5f287861a5a5c200462db33430dc51a7a9df115369107bb2413eafceb22daa1b"
       }
     },
     {
       "name": "odin-followup-neko-input",
       "directory": "packages/odin-followup-neko-input",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-neko-input",
       "description": "Verify streaming terminal input decoding in Neko.",
@@ -3577,17 +3577,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "0de45ecd1c8123b338e9f41bb562b4fe"
+        "value": "36285f64fbbb92ec94fd3c72793145eb"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "23a282a4b71246415142db29dfce44e1a64422917959d09507a42c4e73e59292"
+        "digest": "2c073c283fa80c299f8a67f7d6c976718a02c9ee94e137e9eeda9a7d26e2def1"
       }
     },
     {
       "name": "odin-followup-nodetto-app",
       "directory": "packages/odin-followup-nodetto-app",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-nodetto-app",
       "description": "Migrate the native Nodetto diagram editing workflow to Odin.",
@@ -3624,17 +3624,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "14c2d0f3768fb0952d9039a8e932a93f"
+        "value": "fc00f17318a6b626f83f12abeebc520d"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "42569050d717fc1d5dfa372d40562d2c4501c6043eb27595eecab34bb244d4fb"
+        "digest": "82263ebda8f4f96cebfdf8cdd2359b114e4bfdd576cfdf9f5a988d0a8359c4ec"
       }
     },
     {
       "name": "odin-followup-noko-parity",
       "directory": "packages/odin-followup-noko-parity",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-noko-parity",
       "description": "Audit Noko against pinned Rust behavior and repair missing Odin features with independent verification.",
@@ -3671,17 +3671,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "96da7abbd3fb6f59683b52d956938cce"
+        "value": "5dc77dde614837130568fd079879f89d"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "9c43d7e5d56d358b2f1bb28938aef4d97e59423174436c98ae5ba351a9adf7cf"
+        "digest": "e693a099ccbafc638b46c60228472f85770f8055816eeb5db3dda5a926bfebd6"
       }
     },
     {
       "name": "odin-followup-pdf-window",
       "directory": "packages/odin-followup-pdf-window",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-pdf-window",
       "description": "Verify native PDF embedding in the Emaki rich editor.",
@@ -3718,17 +3718,17 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "07ab12694e183d0143d28f83b0f20e49"
+        "value": "228499bbb83824ec91e120c8fe7beffc"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "f39219e33884e9b294775d3386c20a4b76ea2d1dc4de43e1ac82103e840f8b81"
+        "digest": "828531ea173865c051caf087eff15412340ee719cda840ebc9b0ce08ac55c4e9"
       }
     },
     {
       "name": "odin-followup-rich-lasso",
       "directory": "packages/odin-followup-rich-lasso",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "kind": "workflow",
       "title": "odin-followup-rich-lasso",
       "description": "Port editable rich text lasso selection to Emaki.",
@@ -3765,11 +3765,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "ef06cc6098777d78a4792c30ea11b8d4"
+        "value": "221d1acffc74db9c427c6db2f38e99e4"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "441fc7e8382ccdbd7f1343006338b5b91b0dc7b0fe69ddc78ddc5242f2f392fc"
+        "digest": "5093ebb37c15b87f957f7f907eb653b7c6e7389ac3b80aecf22c54e472cbd020"
       }
     },
     {

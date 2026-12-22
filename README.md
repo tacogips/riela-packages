@@ -332,9 +332,9 @@ These packages use `claude-code-agent`. The Codex-derived variants inherit the m
 - [gemini-neon-terra-design-and-implement-review-loop](packages/gemini-neon-terra-design-and-implement-review-loop) -
   Gemini 4 Neon (via Antigravity `agy`) writes designs and Terra-ready implementation plans and runs the plan, implementation and integration reviews. Codex GPT-6.2 Sol runs the read-only design review. Codex GPT-6.1 Terra (medium) implements every dependency-ready plan in unbounded shared-branch fanout and applies corrections returned by reviewers.
 - [gemini-neon-claude-sonnet-design-and-implement-review-loop](packages/gemini-neon-claude-sonnet-design-and-implement-review-loop) -
-  Install `gemini-neon-terra-design-and-implement-review-loop` first in the same scope. Gemini 4 Neon designs and Claude Sonnet 5.5 implements. Both phases check Quint and Lean 4 independently and record unavailable tools.
+  Install `gemini-neon-terra-design-and-implement-review-loop` first in the same scope. Gemini 4 Neon designs and Claude Sonnet 5.6 implements. Both phases check Quint and Lean 4 independently and record unavailable tools.
 - [fable-claude-sonnet-design-and-implement-review-loop](packages/fable-claude-sonnet-design-and-implement-review-loop) -
-  Install `gemini-neon-terra-design-and-implement-review-loop` first in the same scope. Claude Fable 5 designs and Claude Sonnet 5.5 implements. Both phases check Quint and Lean 4 independently and record unavailable tools.
+  Install `gemini-neon-terra-design-and-implement-review-loop` first in the same scope. Claude Fable 5 designs and Claude Sonnet 5.6 implements. Both phases check Quint and Lean 4 independently and record unavailable tools.
 - [claude-code-deepdesign](packages/claude-code-deepdesign) -
   Create design-doc specifications, review deep, broad, and adversarial lenses concurrently with bounded read-only fanout, reduce findings, and revise until accepted. `backend: claude-code-agent`.
 - [claude-code-adversarial-implementation-review-loop](packages/claude-code-adversarial-implementation-review-loop) -

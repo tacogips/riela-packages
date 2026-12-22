@@ -1,6 +1,6 @@
 {
   "name": "odin-followup-gauge-bundle",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "title": "odin-followup-gauge-bundle",
   "description": "Build and verify the AI Usage Gauge macOS app bundle.",
   "tags": [
@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "0af5734f9a06824b8a04f4defcd458ea",
+  "checksum": "eca57deb57fd3f17cfdbdc6e9227fef2",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-gauge-bundle",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "8734e5c356989f7a1d1be17c08c5119c498c24c2c526e32f1bce936e4daae699"
+    "digest": "4ef0701361cc37c382666a277c027edbb53582a03c2e564195a52fed60a0b126"
   }
 }
