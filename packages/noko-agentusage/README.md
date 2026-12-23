@@ -16,6 +16,6 @@ riela workflow run noko-agentusage
 ```
 
 Read the workflow prompts and command nodes before running. Design revisions
-use Sol. Terra implements and tests. A failed verification or review routes
+use gemini-4-neon through antigravity-agent. Terra implements and tests. A failed verification or review routes
 back to implementation. Check the verified route and explicit review verdict
 before merging any changes.

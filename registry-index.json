@@ -3142,10 +3142,12 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -3154,11 +3156,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "7a1dba1b8dc7875d528da1741d116933"
+        "value": "bb4f567834651f624c48cc1b10a2822c"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "d1e6f41048e3a1bc9786cc035f2187502b127d88697a4a28575ce04bc6ab91c0"
+        "digest": "7661178620d448f89443a6da51cb68bbfa0804e4356e16ea31e05cae018e3d5d"
       }
     },
     {
@@ -3201,11 +3203,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "8a5d1e246c168f75ba3f7d5d19e05015"
+        "value": "31572febb93472d5b9f5f708e7e49fbf"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "6bbea714138dda87362aeee8594358448ba588395b30e6bce9c7dcdb317d843d"
+        "digest": "9faa5e0a432cc7ee206785b2399f3243f06aa5a5ac13f00297bb3bdc1f273cdd"
       }
     },
     {
@@ -3248,11 +3250,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "2b23aeded924f93addec4abf8c1f5ceb"
+        "value": "c6d4959642c870287338bdfff6a49147"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "1e3d39da14074fcc1bd1e542635cd04b6f00553adc4c039703ed4d1fe1192b71"
+        "digest": "3c5a98e5d2302e143a8ff29c1ab45e982204d325e3227336755c68c684b31578"
       }
     },
     {
@@ -3295,11 +3297,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "388ec76d8a405dc838d4f5903a0ecc04"
+        "value": "24f5e9d658a2cad87442906948ab27cf"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "0c143df6de821d107c07765efa256700fc689e193483c9632564407b653f0936"
+        "digest": "da8cc9502fd75ef5db4f65ff8a12b453ef82a20a3407d3b054222264197b2f80"
       }
     },
     {
@@ -3342,11 +3344,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "905f857b3554dd1c6f85dd7309dfd002"
+        "value": "6ee3e312b79cfe42de503568525f7210"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "c8ff457796ff001c432eb53e388a7a81a7c5825d2b4da4f804d2641969992996"
+        "digest": "e8336b90d5b405ec70d7c5353719d7d4ece683ba23e8b90d1689ce2c5da14917"
       }
     },
     {
@@ -3389,11 +3391,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "eca57deb57fd3f17cfdbdc6e9227fef2"
+        "value": "7fdd51562c1bea164f2d60b4b764f0fc"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "4ef0701361cc37c382666a277c027edbb53582a03c2e564195a52fed60a0b126"
+        "digest": "4b72ea4881f0c243d8570ceb90b0f2877d9e17ec291bc03ed5191f69ebc8ebd3"
       }
     },
     {
@@ -3436,11 +3438,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "2760f4379e87a82c83d103139913658c"
+        "value": "f875cfac278219df2f9aadba6b73975f"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "3fe6de2339bfa40de99fd924ddd496c00cb8c8c9e069ade2396cfbafe0207627"
+        "digest": "3d42d2d60c09ca94b013d4cfb337e685385efcc8eed832ac8058d459807c4f68"
       }
     },
     {
@@ -3483,11 +3485,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "4f0011c3c7e25c89ce899b267a63d2b9"
+        "value": "f6c7bc169ba3b4c6968058dbe6afa799"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "34de817b54ab3cc431c410f07d9831c3ab62f37899f32ad6296fd4698ed9ab1a"
+        "digest": "5565eada45dc6606cf548ec1603a6ae89407af05afae4ec2623405c8f792cbd3"
       }
     },
     {
@@ -3530,11 +3532,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "9a0fe5728a6999482fa38dee793c31ce"
+        "value": "266006279e8cc6080dd1f7d8e6d42eb4"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "5f287861a5a5c200462db33430dc51a7a9df115369107bb2413eafceb22daa1b"
+        "digest": "da1f78c0ec542732216d5238fdf71cbfc34dc7be083e3dece4dfb4d7e79e6483"
       }
     },
     {
@@ -3577,11 +3579,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "36285f64fbbb92ec94fd3c72793145eb"
+        "value": "b1204c363147df3070024f88d2e88483"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "2c073c283fa80c299f8a67f7d6c976718a02c9ee94e137e9eeda9a7d26e2def1"
+        "digest": "50bcb1bb1482e611f9a2bdaa332e9391b70a7537cde6140d23d9117b5e0f5e6d"
       }
     },
     {
@@ -3624,11 +3626,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "fc00f17318a6b626f83f12abeebc520d"
+        "value": "56ef901491fa9c35c1d43d4898d154bf"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "82263ebda8f4f96cebfdf8cdd2359b114e4bfdd576cfdf9f5a988d0a8359c4ec"
+        "digest": "bd8f0968a034ff0278a200c582267be3e1dc1d477c7c8da1574ddbe413a00925"
       }
     },
     {
@@ -3671,11 +3673,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "5dc77dde614837130568fd079879f89d"
+        "value": "c383b26899395f915c69bae70f975f2d"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "e693a099ccbafc638b46c60228472f85770f8055816eeb5db3dda5a926bfebd6"
+        "digest": "ba7d8f3dd37bf2edc571a20a31ce7ecceddf745c8ebca0c940adb3096fd943ef"
       }
     },
     {
@@ -3718,11 +3720,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "228499bbb83824ec91e120c8fe7beffc"
+        "value": "0d4502a3b83c7963022c92c296b68e77"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "828531ea173865c051caf087eff15412340ee719cda840ebc9b0ce08ac55c4e9"
+        "digest": "122524772d43aa2e68aeaaadfe7c7e7a258adde48376974f02ff7c80487002f5"
       }
     },
     {
@@ -3765,11 +3767,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "221d1acffc74db9c427c6db2f38e99e4"
+        "value": "7a5e75bcfe8a97f39a4c7e9e16e6c3cb"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "5093ebb37c15b87f957f7f907eb653b7c6e7389ac3b80aecf22c54e472cbd020"
+        "digest": "9ae05b7a0e10e9e7029a9a2aa65a88daa576a518e33910b13bc251ce52d12d99"
       }
     },
     {
@@ -4177,10 +4179,12 @@
           "migration"
         ],
         "backends": [
-          "codex-agent"
+          "codex-agent",
+          "antigravity-agent"
         ]
       },
       "backends": [
+        "antigravity-agent",
         "codex-agent"
       ],
       "dependencies": [],
@@ -4189,11 +4193,11 @@
       "skills": [],
       "checksum": {
         "algorithm": "md5",
-        "value": "94a47024635aaa977de9286314716b02"
+        "value": "7aa1924a2d3cae193e88e7ba07c09979"
       },
       "integrity": {
         "digestAlgorithm": "sha256",
-        "digest": "14377e709a0fe8a3d6d16ce51526cad83b0008fec56e36454ff6963f98873ed9"
+        "digest": "a3f6e4fd434d8d079f506c3fceefda15b8c84621ec2bc4a0d0c74b0465afc2b7"
       }
     }
   ]

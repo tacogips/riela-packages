@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "2b23aeded924f93addec4abf8c1f5ceb",
+  "checksum": "c6d4959642c870287338bdfff6a49147",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-bukko-graph-camera",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "1e3d39da14074fcc1bd1e542635cd04b6f00553adc4c039703ed4d1fe1192b71"
+    "digest": "3c5a98e5d2302e143a8ff29c1ab45e982204d325e3227336755c68c684b31578"
   }
 }

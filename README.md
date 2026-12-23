@@ -470,21 +470,21 @@ These packages use `cursor-cli-agent`. Each one inherits the matching Codex work
 | [codex-deep-creation](packages/codex-deep-creation) | workflow | `codex-agent` | - |
 | [codex-deepdesign](packages/codex-deepdesign) | workflow | `codex-agent` | - |
 | [codex-design-and-implement-review-loop](packages/codex-design-and-implement-review-loop) | workflow | `codex-agent` | Codex |
-| [noko-agentusage](packages/noko-agentusage) | workflow | `codex-agent` | - |
-| [odin-followup-bukko-book-chat](packages/odin-followup-bukko-book-chat) | workflow | `codex-agent` | - |
-| [odin-followup-bukko-graph-camera](packages/odin-followup-bukko-graph-camera) | workflow | `codex-agent` | - |
-| [odin-followup-bukko-parity](packages/odin-followup-bukko-parity) | workflow | `codex-agent` | - |
-| [odin-followup-emaki-parity](packages/odin-followup-emaki-parity) | workflow | `codex-agent` | - |
-| [odin-followup-gauge-bundle](packages/odin-followup-gauge-bundle) | workflow | `codex-agent` | - |
-| [odin-followup-gauge-parity](packages/odin-followup-gauge-parity) | workflow | `codex-agent` | - |
-| [odin-followup-gauge-projection](packages/odin-followup-gauge-projection) | workflow | `codex-agent` | - |
-| [odin-followup-gekko-picking](packages/odin-followup-gekko-picking) | workflow | `codex-agent` | - |
-| [odin-followup-neko-input](packages/odin-followup-neko-input) | workflow | `codex-agent` | - |
-| [odin-followup-nodetto-app](packages/odin-followup-nodetto-app) | workflow | `codex-agent` | - |
-| [odin-followup-noko-parity](packages/odin-followup-noko-parity) | workflow | `codex-agent` | - |
-| [odin-followup-pdf-window](packages/odin-followup-pdf-window) | workflow | `codex-agent` | - |
-| [odin-followup-rich-lasso](packages/odin-followup-rich-lasso) | workflow | `codex-agent` | - |
-| [workspace-host](packages/workspace-host) | workflow | `codex-agent` | - |
+| [noko-agentusage](packages/noko-agentusage) | workflow | `antigravity-agent`, `codex-agent` | - |
+| [odin-followup-bukko-book-chat](packages/odin-followup-bukko-book-chat) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-bukko-graph-camera](packages/odin-followup-bukko-graph-camera) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-bukko-parity](packages/odin-followup-bukko-parity) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-emaki-parity](packages/odin-followup-emaki-parity) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-gauge-bundle](packages/odin-followup-gauge-bundle) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-gauge-parity](packages/odin-followup-gauge-parity) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-gauge-projection](packages/odin-followup-gauge-projection) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-gekko-picking](packages/odin-followup-gekko-picking) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-neko-input](packages/odin-followup-neko-input) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-nodetto-app](packages/odin-followup-nodetto-app) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-noko-parity](packages/odin-followup-noko-parity) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-pdf-window](packages/odin-followup-pdf-window) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [odin-followup-rich-lasso](packages/odin-followup-rich-lasso) | workflow | `antigravity-agent`, `claude-code-agent`, `codex-agent` | - |
+| [workspace-host](packages/workspace-host) | workflow | `antigravity-agent`, `codex-agent` | - |
 | [codex-goal](packages/codex-goal) | workflow | `codex-agent` | - |
 | [codex-impl-plan-completion-loop](packages/codex-impl-plan-completion-loop) | workflow | `codex-agent` | - |
 | [codex-impl-plan-completion-review-loop](packages/codex-impl-plan-completion-review-loop) | workflow | `codex-agent` | - |

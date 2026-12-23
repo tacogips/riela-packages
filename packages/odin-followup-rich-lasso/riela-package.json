@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "221d1acffc74db9c427c6db2f38e99e4",
+  "checksum": "7a5e75bcfe8a97f39a4c7e9e16e6c3cb",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-rich-lasso",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "5093ebb37c15b87f957f7f907eb653b7c6e7389ac3b80aecf22c54e472cbd020"
+    "digest": "9ae05b7a0e10e9e7029a9a2aa65a88daa576a518e33910b13bc251ce52d12d99"
   }
 }

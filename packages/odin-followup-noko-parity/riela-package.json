@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "5dc77dde614837130568fd079879f89d",
+  "checksum": "c383b26899395f915c69bae70f975f2d",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-noko-parity",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "e693a099ccbafc638b46c60228472f85770f8055816eeb5db3dda5a926bfebd6"
+    "digest": "ba7d8f3dd37bf2edc571a20a31ce7ecceddf745c8ebca0c940adb3096fd943ef"
   }
 }

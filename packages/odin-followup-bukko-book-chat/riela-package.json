@@ -14,7 +14,7 @@
     "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "8a5d1e246c168f75ba3f7d5d19e05015",
+  "checksum": "31572febb93472d5b9f5f708e7e49fbf",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/odin-followup-bukko-book-chat",
   "dependencies": [],
@@ -35,6 +35,6 @@
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "6bbea714138dda87362aeee8594358448ba588395b30e6bce9c7dcdb317d843d"
+    "digest": "9faa5e0a432cc7ee206785b2399f3243f06aa5a5ac13f00297bb3bdc1f273cdd"
   }
 }

@@ -1,7 +1,9 @@
-"""Static distribution contract for the 13 odin-followup-* packages.
+"""Static distribution contract for the migration packages.
 
-Checks role routing, provider metadata, prompt safety text and README wording,
-then proves the checker is mutation sensitive by feeding it broken copies.
+Checks role routing, provider metadata, prompt safety text and README wording
+of the 13 odin-followup-* packages, and the design-revision editor profile of
+all 15 packages that have one. Then proves each checker is mutation sensitive
+by feeding it broken copies.
 """
 import json
 import re
@@ -13,7 +15,7 @@ ROUTES = {
     'design': ('gpt-6.3-astra', 'codex-agent'),
     'design-review': ('gemini-4-neon', 'antigravity-agent'),
     'review': ('gemini-4-neon', 'antigravity-agent'),
-    'design-revision': ('claude-sonnet-5-6', 'claude-code-agent'),
+    'design-revision': ('gemini-4-neon', 'antigravity-agent'),
     'implement': ('claude-sonnet-5-6', 'claude-code-agent'),
     'test': ('claude-sonnet-5-6', 'claude-code-agent'),
 }
@@ -45,6 +47,33 @@ def problems(pkg):
     return out
 
 
+def revision_problems(pkg):
+    """Return violations of the design-revision editor profile."""
+    out = []
+    node = pkg['node']
+    profile = (node.get('model'), node.get('executionBackend'), node.get('effort'))
+    if profile != (*ROUTES['design-revision'], 'medium'):
+        out.append('design-revision route')
+    if node.get('agentSandbox') != 'workspace-write':
+        out.append('design-revision sandbox')
+    if 'codexAdditionalArgs' in node or 'claudeAdditionalArgs' in node:
+        out.append('design-revision foreign provider args')
+    if node.get('antigravityAdditionalArgs', []) != []:
+        out.append('design-revision antigravity args')
+    for key, backends in (('manifest', pkg['manifest']['backends']),
+                          ('manifest workflow', pkg['manifest']['workflow']['backends'])):
+        if 'antigravity-agent' not in backends:
+            out.append(f'{key} lacks design-revision backend')
+    return out
+
+
+def load_revision(node_path):
+    return {
+        'node': json.loads(node_path.read_text()),
+        'manifest': json.loads((node_path.parents[3] / 'riela-package.json').read_text()),
+    }
+
+
 def load(path):
     w = path / 'workflows' / path.name
     nodes, prompts = {}, {}
@@ -68,11 +97,41 @@ for path in packages:
         failed = True
         print(path.name, *found, sep='\n  ', file=sys.stderr)
 
+revision_nodes = sorted((root / 'packages').glob('*/workflows/*/nodes/node-design-revision.json'))
+assert len(revision_nodes) == 15, len(revision_nodes)
+for node_path in revision_nodes:
+    found = revision_problems(load_revision(node_path))
+    if found:
+        failed = True
+        print(node_path.parents[1].name, *found, sep='\n  ', file=sys.stderr)
+
 # Mutation sensitivity: every mutation of a good fixture must be detected.
 good = load(packages[0])
 if not failed:
     assert problems(good) == [], 'fixture must be clean'
     import copy
+
+    good_revision = load_revision(revision_nodes[0])
+    assert revision_problems(good_revision) == [], 'revision fixture must be clean'
+    revision_mutations = {
+        'former Claude revision profile': lambda m: m['node'].update(
+            model='claude-sonnet-5-6', executionBackend='claude-code-agent'),
+        'former Codex revision profile': lambda m: m['node'].update(
+            model='gpt-6.2-sol', executionBackend='codex-agent'),
+        'revision effort': lambda m: m['node'].update(effort='high'),
+        'revision sandbox': lambda m: m['node'].update(agentSandbox='read-only'),
+        'codex args': lambda m: m['node'].update(codexAdditionalArgs=[]),
+        'claude args': lambda m: m['node'].update(claudeAdditionalArgs=[]),
+        'antigravity args': lambda m: m['node'].update(antigravityAdditionalArgs=['--x']),
+        'manifest backend': lambda m: m['manifest']['backends'].remove('antigravity-agent'),
+        'manifest workflow backend': lambda m: m['manifest']['workflow']['backends'].remove('antigravity-agent'),
+    }
+    for name, fn in revision_mutations.items():
+        broken = copy.deepcopy(good_revision)
+        fn(broken)
+        if not revision_problems(broken):
+            failed = True
+            print('mutation not detected:', name, file=sys.stderr)
 
     def mutate(fn):
         m = copy.deepcopy(good)
@@ -84,6 +143,8 @@ if not failed:
         'wrong model': lambda m: m['nodes']['review'].update(model='gpt-6.2-sol'),
         'wrong backend': lambda m: m['nodes']['test'].update(executionBackend='codex-agent'),
         'wrong effort': lambda m: m['nodes']['design'].update(effort='high'),
+        'former revision profile': lambda m: m['nodes']['design-revision'].update(
+            model='claude-sonnet-5-6', executionBackend='claude-code-agent'),
         'Ghostty missing': lambda m: m['prompts'].update(implement=m['prompts']['implement'].replace('Ghostty', '')),
         'TMPDIR missing': lambda m: m['prompts'].update(test=m['prompts']['test'].replace('TMPDIR', '')),
         'volume literal': lambda m: m['prompts'].update(design=m['prompts']['design'] + '/Volumes/x'),

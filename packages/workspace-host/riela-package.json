@@ -9,10 +9,11 @@
     "migration"
   ],
   "backends": [
-    "codex-agent"
+    "codex-agent",
+    "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "94a47024635aaa977de9286314716b02",
+  "checksum": "7aa1924a2d3cae193e88e7ba07c09979",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/workspace-host",
   "dependencies": [],
@@ -26,11 +27,12 @@
       "migration"
     ],
     "backends": [
-      "codex-agent"
+      "codex-agent",
+      "antigravity-agent"
     ]
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "14377e709a0fe8a3d6d16ce51526cad83b0008fec56e36454ff6963f98873ed9"
+    "digest": "a3f6e4fd434d8d079f506c3fceefda15b8c84621ec2bc4a0d0c74b0465afc2b7"
   }
 }

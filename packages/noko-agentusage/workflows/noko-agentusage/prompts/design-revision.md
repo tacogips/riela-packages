@@ -33,6 +33,6 @@ Unify per-turn usage and cost reporting with a typed provider
         ledger and stable operator view. Handle resets, corrections, partial data, unknown
         price and duplicate terminal events without double charging. Integrate through
         adapter, aicli and flowrun. Test real CLI paths against independent fixtures.
-Sol 6.2: revise the current design.md and its proofs in response
+Gemini 4 Neon: revise the current design.md and its proofs in response
     to the latest review or verification failures. Retain correct decisions. Do not
     change production code, tests or approvals. Return a summary of the corrections.

@@ -9,10 +9,11 @@
     "migration"
   ],
   "backends": [
-    "codex-agent"
+    "codex-agent",
+    "antigravity-agent"
   ],
   "registry": "default",
-  "checksum": "7a1dba1b8dc7875d528da1741d116933",
+  "checksum": "bb4f567834651f624c48cc1b10a2822c",
   "checksumAlgorithm": "md5",
   "workflowDirectory": "workflows/noko-agentusage",
   "dependencies": [],
@@ -26,11 +27,12 @@
       "migration"
     ],
     "backends": [
-      "codex-agent"
+      "codex-agent",
+      "antigravity-agent"
     ]
   },
   "integrity": {
     "digestAlgorithm": "sha256",
-    "digest": "d1e6f41048e3a1bc9786cc035f2187502b127d88697a4a28575ce04bc6ab91c0"
+    "digest": "7661178620d448f89443a6da51cb68bbfa0804e4356e16ea31e05cae018e3d5d"
   }
 }
